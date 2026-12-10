@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:13:10.203892+00:00",
+ "updatedAt": "2026-12-10T09:06:55.669876+00:00",
  "categories": {
   "us_economy": {
    "country": "us",
@@ -9,144 +9,154 @@
    "source": "Google News",
    "items": [
     {
-     "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-     "published": "2026-12-09T03:33:13+00:00",
+     "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!'",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeW14ZkJ6MXRxc3JHVE1FdkVZN1YwWTRrYjlRelkxemFmOU1SUnRhX1RzS0M4aEVQNWRrdVVNNFhhTkZMTFlCWmhtWFR2bEdkMkNrajFuY2RYSXVTQWtCdnRfeDNPZXk5b241emQ1RUxxUEJHRm81akl0UTBYaG8?oc=5",
+     "published": "2026-12-10T05:43:08+00:00",
      "outlet": "Reuters",
      "coverage": 5,
      "related": [
       {
-       "outlet": "The New York Times",
-       "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORml6UEo0S1BTUlRpQ19KYkFzN2JiLThVX2tfWkdrajlrSmlxTi11cFMxQzhwV2JiVXU3Vm9WaFVOWEdiMXozS1FsN1BMVGVnc0lyRXFlUXZXa0N1VWRhSmh0SWVxeHBtYTdvb0lNMnpYN2FfMmNrSHNQT29oT2V5bDhxcTYyQ3FRd3pHQg?oc=5"
+       "outlet": "CNN",
+       "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5"
       },
       {
-       "outlet": "CNBC",
-       "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm9teFZOMko3MlJtSm5ZZFp6b3JISmVhTGxOLUVEWkp3X01mdmxfaVU1QmJvZm1HXzZzLWhKWlRja0RtVG1Xck1fTDY3U3d1WmYzT2swOExtR3Nrb3ZNLVJVRWR1VjA3UEdoRk92N050ZXpGV0EySEZZNFJaNFNUM1p6NHDSAYoBQVVfeXFMT05iSDRoYWlCbk1qQjExQWliMmJLeWVQaGdSUGN2U2pZcjkwb2VxTDBCT2xXamNRNUhwRG81Q0dUa0s5V05nUTE3eHZLdHpvT0VyUUJxdlAwTHRoMGpSTU91ajZJYVRtcWZ6SnZSUTNMNThjTGlKc282ak1LaW16RXlUcGtPQ3RqNFV3?oc=5"
-      }
-     ],
-     "direct": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
-    },
-    {
-     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
-     "published": "2026-12-09T03:05:56+00:00",
-     "outlet": "CNBC",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "Reuters",
-       "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
-      },
-      {
-       "outlet": "Investor's Business Daily",
-       "title": "Futures Fall With Fed Decision Due; Trump Makes This Demand",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5"
+       "outlet": "Forbes",
+       "title": "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjI3S0lmQ2RBcVNyckRlMU1xSzJvRzA1QTgxeTdZTmdmY0xFb1dSdTZwY295aktydlI5YXNwNy1PQjBaemwwWnFaUXdJSWx5MVNmYjNlWHpUQk9RRm1FYmRkVklOZDZQM2hrODhoM2I5dXdyZTcydnp3M0ZSc2pTMzh1OURmaUxWVTEyOHNZTnlyNUNHSVk3SndoZ1ZWY2tsUkFWN2pLTnAtTDh6NmNpSmdQV3BUcnd0WHB3QlM4OVl0dGMtdmdWUGczd1RFTHpVOG83aXZ2anhzNjhIbkRfSjNCMzVWZw?oc=5"
       }
      ]
     },
     {
-     "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5",
-     "published": "2026-12-08T21:10:00+00:00",
-     "outlet": "Barron's",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "The New York Times",
-       "title": "Opinion | The Bizarre Math Behind Elon Musk’s Grandest Plan",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OdlNxVUd6NERBQ3FRaE1aZmdKUXhJUDY3S082WDZxU3hPeEI1akZvQ1RfblRIYWIzclhqOTNyNUpZeHg4S3NENHlDTUJvOHl6U1RfWVhkSUFYYlZDQlBfSkVuZWc3RFE0Ym9rbUFvTzZUU2xCUmlxd0xDc2I?oc=5"
-      },
-      {
-       "outlet": "WSJ",
-       "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Lululemon to eliminate 53 jobs, many in Portland, as it exits footwear business",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVFF2RHQ2Z2VIU3JPSGpqTEhDYnppWVZxdGtndHY1cWlGSnZqXzZIc2hLOGJjR2MxdE9qc2tEYXl1OWE2ZjNTWlI3eVBQaC1KMmJmNG8wbWlIcUZNNnhsT3Z1ZTdiVXJqUDl4WG1pbHpyUzNNQ1lKazM5ZE5EeDg5UWpXSXczWk5ibjZXS0VOUktJc1NHcXFKWGx6dU1YSTlFZXhTbjNaNVhKeEJ4V3dzUDlqaU9rYXNKa2VQWXNIakIyTHNG0gHYAUFVX3lxTE5XRUdtSUNUTjRnMkk2MENzelM0MFJNYi1Lb0h2ZzlWeTNTLVZPYTdfX196QTdyeXhxeFdkWkVETzQ3ZkhsWlVMMEtSWmJLUjB2UmZKZEhGZkRqejVMcjlFWkFYN0htN01OT01DaWh5Q05CbUFUR252b0FhcXRMLU81elI3dVRWbnRLX3EtSy1reVhrc0VNb2JRbzJZbVRRZ1VhNU04bzZjdzg4WGNzN2dEbnl0NE1NOGViaW1sV2ZqckkxTkpXTExtZ0lOenAtTTcteHBsRTRRUg?oc=5",
-     "published": "2026-12-08T23:19:00+00:00",
-     "outlet": "OregonLive.com",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "The Economist",
-       "title": "Recovery will be a stretch for Lululemon",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3Zsbk1fWXhmLUptRXhaUG1fUEZzZ2VXc2dfc2JkQ3Z2NXhzZV9EbHBpcC1rRm9fbHZoSUpZTGw1aW5Hd2I4SV8yeTVHa2RuaWlWWTY4SUpsOExPTm9iUTZBc3dlQ3RvMklvaVpNdTZYcU9XMDZvOTBOd3VFV1JQdGJaRTdQRFc0SGZqNXVfLXctOHROTzk4?oc=5"
-      },
-      {
-       "outlet": "CNBC",
-       "title": "Lululemon says it will exit footwear category, reports declining sales",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OMWtvZU1rUnRGTEZBQjNuOWVwYkpzOU50eFFCeUtDcVBJT0hReV9KZUV3X3F6eTR3X20yQTcwZG5qRmItdms4ejc2cHc2Q0Y3MjhON0NXbm5UcGMxM21wbFZjU3BERHFIa1dLUzVPZFVkYV82LVlZ0gF8QVVfeXFMTlRMSnZia3NoZm5RbHJSMk4xZkVBWXFRLXJ6eU13YW1FRndMYWlqQVdZSXh5RnMtRkFwa292cG0xQXlGQy0xeUN4ZjZUS2lRZ1kwVUxXa05XSGk5OTRSSGFzZXJwa3RfR29BYmVndU9Kdm9Na083RWl3cWk3Mw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk0wQ1A3MXplX0lNQklyM2tyeXo0dWgtOFZPS2xyX1dNWEpBY0pjb3I1aHhxSFZWaUVvLUYtbllsd0w1LVEwaHNlSy1fUkZBOW8wRXd4c1RXNlNTM0NROS1VMzdtSWF5Qlh0OF9xejRKSXBMOEdTQ0lrMUpNclNxcXN1emd0TTBvLWlESFFmWG1FdkRHUVFpUTlxTFhqUER4Vk5jbTBXUnRBYzBUZmt3?oc=5",
-     "published": "2026-12-09T03:57:22+00:00",
+     "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+     "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NT1ROdnRhNlVUT0pxcS05ZTRaem1DN3UtOXZ5TmYtRXVhSEgtZTlfMFNIdkp0QWRqOHc5ZGlvd25FUktWRWJ5T25QUTZ6MXZqU2lNX1dwUmdaWW9PWFEyUzItd19mZEp0VkVHRmFrd08wZGY3dVM1cUE0WQ?oc=5",
+     "published": "2026-12-10T02:38:18+00:00",
      "outlet": "The New York Times",
      "coverage": 5,
      "related": [
       {
        "outlet": "CNBC",
-       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5"
+       "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3NaV0dFbWI4RDZmcnNCZlhObGNnUVlvSlpyVmlWN19JS0hWdDN2Q0J3Z2tmRENxTVVPNWplXzhqU1hqd0pPci1pejhSXzJ1WnJsMjVScFhFNzZTUVBvSTdHc0pLbVkwaUFvUWJDM1lZWHZiNEVvWnpQSlVNaFEtRE90QUfSAYoBQVVfeXFMUDBOclZfUnA2T1BUMFg0THc4MlRSV18xUVFZcUcxRXVsU1VNZFl0d3JYdkxwZWRVWGcxdG1odFlfby1fcGU2LWk5eHZSYVVySGdNOS15bzFtVXFEOUxVQjRYblpEeTNqVzNqNENVY3RBLU5vSWxJUVRqUWE1Mzg1Um5ITkdEanMyMERn?oc=5"
       },
       {
-       "outlet": "AP News",
-       "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5"
+       "outlet": "Reuters",
+       "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5"
+      }
+     ],
+     "direct": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+    },
+    {
+     "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
+     "published": "2026-12-09T21:36:13+00:00",
+     "outlet": "NBC News",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "Yahoo Finance",
+       "title": "Fed raises interest rates by quarter percentage point, projects at least 2 more hikes next year",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcDhocmpkS3l2dEh3M0tBVzBXMkNmVVNua2VkdTdyR3kwVTYtaEtuSEQzVWhVNTdsZmVJREFodVhZRUFTaC1jVXN1a2NoRTNfR2swVFRyd3NrZlUzWFFseUNpakJsOXBoSXU2TWdQcDdWTXA5OFQ0dVlFaGxPTkRXaUpLQ1ktUG9GQVBIcnAyYkxwMEJxcmxKMWZwenBVWUtNQ0lYRElTcEp0eklHSG9CcGFUZnl5NUpFZkhpbUc0ZGpCNzdZemRaTHFaZzdHNGxVTFhyTS1SU0lpXzBSODBqN0FzOVFhRjN3cFdfVFJzdw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "title": "Gold falls from 3-week high as markets assess Fed decision",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5"
       }
      ]
     },
     {
-     "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+     "title": "Exclusive | USDA Starts New Probe Into Two Brazilian Meatpackers",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmFtTDRvTFdfdDJKVXdrUmY5TG9sUWliU3pqZXRIc3BZX0FiblBEdnd1ODZIb3FtWVBWQ3hOYy1NQjJpbnZDVGJTUEt1dGxUV2lIV1dyc25ibkRTeXV0MlNYOHVoRlJvSXdkUFh5WHg1Z1RvZS1wNC1jdVBsbS1ieGZCRk04M2g4LVR4SE5lb3puajNueWRJLVF5SVhYOWVEd0dWb2lfcw?oc=5",
-     "published": "2026-12-09T00:33:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEIxYnNuS2FZSWpOeUFOOEluSzM1MWIzT2p3bWdvTUlFRnItZzJESnhwYjN5S1pCX21NM3JEdGRsX0RHbmpibXc2MFI5Z1BqemJ6NGttbVN1MW5kVl91bDBRcTE5VkIzQnA2NngzNjI4NmxreURUSmRkTnl1aDJXNzBxam83eEZmemgxUGdSVVUtSHB1?oc=5",
+     "published": "2026-12-10T01:56:00+00:00",
+     "outlet": "WSJ",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "The New York Times",
+       "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVkJFOTdCeWg1V0U5ekNua2k0VkRBRDdVRjlEdEZ3d2FZaHBuSGE5XzlNNU85YkJsU0Rxel9qZ1FrNE1YcmJZeV9YZ05RalRFV1lZQW5kYy10eFpXSDIyTUU5VGh5cVp6amZKQktTaGJkRkpyX1UyOVpfWWp3UHI4TUR5QzlzOGJwY1lWdg?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "title": "Watch live: Blanche, Rollins zero in on meatpacking giants",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa29YcHg1bHZhNFhhQksweTNGVmhZMDRfVnlobFd3c3Z4eUVSd3hVVzNaR29xaU1obnotQ1puM3EwZnQ1d1MtYTRkdGpub0F0QVdFbl96dzFyOXhQNThYMDRtb3EzdXZjUXdCQnIzVEpBMHZ1dVJuakZodEFqd0wzSzNueEVKUUVUNWxDVWh1eTJJQkpGZFNDajJCTGMtTXpabEhLbnBOQ0VYNzl6aUR30gG0AUFVX3lxTE9DX1kwT3hRS1JIZjBBcUlFOGItTElEb19Na0pJMVNDS2xpcUE3WDFmSllXZ0FTcm1pSVJIMXBTcEx2ZVlMcW9IOTV2cU8wLV9yRDRnOS1zTTQ4MUZ5c3BLS05CMkRpaEN0enpIZUYxZDduSEdqcUtMY0ZxMDQ3VDRxa2ZsVURveVlEVFotYjI5bjV2WDg1TkJHLUJGQjhiQkRNdFh1QkVzaUdqb0Vxd3pPQXItMw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
+     "published": "2026-12-10T06:13:13+00:00",
+     "outlet": "The Washington Post",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "Bloomberg.com",
+       "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5"
+      },
+      {
+       "outlet": "WIRED",
+       "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHNUWU1RU2pKQWllcV9MQWFPQU1oVno4TjZpX3pwVFltTGFTdG40d0RZNnRqemk3TmRZQkd5ZWZKSGRIclN3UFBYOHptcEJBWmwwUjZNYlN1cFZqU1Z2V1l2anFtdUxDUVdud21vQ2psRjY0bU1mNUs5ek5IRDFJTnFrNWlidjZYelR5bDVjdE1YV0hwVWc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+     "published": "2026-12-10T03:20:00+00:00",
      "outlet": "AP News",
      "coverage": 1,
      "related": []
     },
     {
-     "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
+     "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXhwaXV3QXYwa09hNHVvLTE1aEc3LUxub2hMSkw0U3ljN25URm0wNnVpN2RPUS1MdVN6aW9rWWk2Y3VPSVdDZzF6OGlSRjBHWXFOWUtaSWtrNEJBRmd0RVZZcjFfN05CWEdaNUJaaE9DRC1ZamJKZmdyWmNjTDJrSmpEN0NrMG1OWnl4aWtDMjVjbnZmckl2RG5kbU1QWWEwdUgzSzJSbHh5Wk1wSXRiaGNB?oc=5",
-     "published": "2026-12-08T22:30:00+00:00",
-     "outlet": "Bloomberg.com",
-     "coverage": 1,
-     "related": []
-    },
-    {
-     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-     "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
-     "published": "2026-12-08T23:18:37+00:00",
-     "outlet": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+     "published": "2026-12-10T03:52:56+00:00",
+     "outlet": "Reuters",
      "coverage": 5,
      "related": [
       {
-       "outlet": "Detroit Free Press",
-       "title": "GM CEO Mary Barra on succession questions: 'It's getting old'",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWUp1QTNqbXoyTUpFNmI1Um0zWTB3ZFI5QnBTZVJWSmVPdFozMlBWSVJYOUQySjZNWWhmVW13RFpBZlctaVdKMkVfTmw0c1FYRzNvLTQ5X3d1LW91Nk80czRHcXZ5NS1MeFpveGhobUNFanA4TVlYV1puS283b05EdlRpRVpDNjVSdjkzVHFwdS1UcEs4akc0YXVsZWNiTVhBU0FEelZuVGhoZENNeXhSOXdFcUwxQW56WGZEUU1rb2ZhWDkxUXg3UGVTY1lkVU9fLWtuY3lueDZjd0tq?oc=5"
+       "outlet": "WSJ",
+       "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTRmOTVuWHR3VUZ5ZFBhU1F5MWFZb1VtVmNmM3NZT0VMWkZTbGk5SVlKMUc5NlpOMFlid2syRHhteHRPTVVOYzg4c2JyVUlBODltVXFpalcxbm9JTU1pQ1EyVjl4MXlLVTR2NDMyRlZJYk1sZTBFR2Z2cmNFRUFKbE90QUJaSXhNcDIteUJXcmU2S1U?oc=5"
       },
       {
-       "outlet": "MotorTrend",
-       "title": "Mary Barra says she is still having fun at GM and has more work to do despite succession speculation.",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZjQ1dEFjSnhCdHpndFBhQl9tMzRnbDhLNGU1WTJrejMwUU9aaEV4TFNvcmZJMFo0WTFXLU16TGlQcjA5aTdUSXRRZUNYZU54X3JHYl9Mc1lyTWRXV1JMcFZMQ0lTVzhnb3hmT3ZZWQ?oc=5"
+       "outlet": "Bloomberg.com",
+       "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkt0TDRsazVOeXNDQ0s4R0dHR2VQbklFZmJaWFl6VEk3RUNUM21GR0pHZGVZZGxMZlpNNWhEV05ER0ZhR193TUFJa0FHbG5RZVZscU13SjZtRll0MWxDU2h4cVFhVjNJaXd3amN1MVJ4a002NVZjLVdMYkkyWTRhcHFfTmJldVRIdjhLVl9Mak5zWUgzUzNwLUEyRWd0S3RBSXhyNjBRUU9oTnBoMEpOUTlMZlI?oc=5"
       }
-     ],
-     "direct": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+     ]
+    },
+    {
+     "title": "Broadcom Inc.: Fiscal Q4 Earnings Snapshot",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMldQS25UbmkwV2xsOHNobnRtVTRoSTNuQTlWYVlPRlU4VVNQQlM0d2dUSk8yS1J4YU9KbjhCQzM0bFdXTzBYMlhWN3NzbzBLOHQtSTNOeWZHWDlnVGdGMzZnV1BpV3VBVzJhUzlIWGNaNU5KQ3Ziby1KTXJ1MTBNRUZYcDNqazlRVV9BSksxSXRWU2pwTW9WeFBOVXM?oc=5",
+     "published": "2026-12-09T21:32:13+00:00",
+     "outlet": "Yahoo Finance",
+     "coverage": 4,
+     "related": [
+      {
+       "outlet": "CNBC",
+       "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5"
+      },
+      {
+       "outlet": "The Information",
+       "title": "What Broadcom’s Fast-Growing AI Chip Business Means for Nvidia",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2pCRE5FRVRWOUZKNl9wdnpxQnhZSWp3cTRIYjlkSU0xSUx6V0duYmtHOFVtZWphdHdsTFlmU2dUTW5zZlFhSERuVFlEUG5Zd0hLV0s0MktuaDFpSzJZY3FoeEIxYXlVMFFncF80OFRhNVZOR0kwNDVWVlVRUzNpX05CN1dRUEg0aENkLUlkVjBwTEFNMDNWT0E1ODV3RzJZdXZhYXpaTFNIakRM?oc=5"
+      }
+     ]
     }
    ]
   },
@@ -158,92 +168,61 @@
    "source": "Google News",
    "items": [
     {
-     "title": "Senate GOP debuts funding patch to scuttle House ‘jam’",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5",
-     "published": "2026-12-09T03:05:17+00:00",
-     "outlet": "Politico",
+     "title": "Shutdown looms as Senate plan stalls, even as House passes funding package",
+     "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZRYUhHOEM4T0RUaC1ORmVXTFgxTjNBRkNSTjI5bDAzVXFlc3EwTnJ2UGlzYmhCNGtwUFJiMExTSC12RmVLaHlHT2QtVmpSZnlDSWFMWWVqMVExWW9yRld0Qnd1bU5kRm15Um1MTlVFemJOV1NHUWpQamF4YjZYWm9TdjJHUDZaQ0VXNW9MVS1NM2g4RFdpREc2dzRDUkJOZGw5QUFoNlhBWlhZZ1RrV3B6a3A?oc=5",
+     "published": "2026-12-10T04:30:00+00:00",
+     "outlet": "The Washington Post",
      "coverage": 5,
      "related": [
       {
        "outlet": "CNN",
-       "title": "GOP leaders on collision course with government shutdown looming",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT081MW1naFc3YXdScXVrbjB1RmlIZEcwSkdmOXAtWWk3Vnk3VmVoT19JRU9ONmVZVHEtSTExTW5kWUN4U0ZjVW9qVFBWdlRWSllVZnEtSW9uaV9FNWQ4VTBZZ2dZbXlGZm8tQ0ZtN1FxWVpZdTNVRmQxT2h4bXc?oc=5"
+       "title": "Thune takes key step toward averting government shutdown with House short-term funding extension",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRVV1WjRHaWRFQVM0bENSNHBjMGRqWmtLMmN1cThBRUdnNGxOUEZlM1hDbWZ5SUpVR3UyQkR6aFIyQWpMbXowb3V1Q1lla2FVYkl3d1BKYmdJdTlYYVdaTzA3Sm5LMGdfeVhtLW41Q2w3WGM4T0tjaTBzR2UxRGtCT09wbWtuQQ?oc=5"
       },
-      {
-       "outlet": "ABC News - Breaking News, Latest News and Videos",
-       "title": "Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEZNV0pvdVB2Y0Fuc0ItOC1xeDJXOXgxVXhoX1pPc1VLMlpSY1pTRXg5RUpMMDJHNi1RaUtKeVhLWUtGWklEMHVEdnZfalc5OV9MZDVyQW83MGh6OTlkWVhNQzlnS1NXQlpMckFrLWRLZ2RNajlKajEtMmdVVzMtcGN4RnZybzhlSk1LR21kSDgtREpjWmNMYkZNSWYzdDZSeU5DYUNnQ2fSAa4BQVVfeXFMTVBTSm5WLXFhd1pqZW1XQVl2M29DcmpDbGM4OG5Xa0Y1dUJ2clJQSTNYS19PY2t0V3FyTEwzZ2huYXZZLXRBb0lrN1I1N3dJYjFQOWlZV3lYNE1HZUo4eHlvY0doSHI2R3B0eXRpcE1rUGk0RWNIWmF4NF9LaDhKbnowaTV5YlRZNTdxM1pzck1VU2dtTjZ6LWh5ZEZZZk9WbldoS2NDMnJELU55RTNR?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Nancy Pelosi bids farewell in final address to Congress",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qXy1pVEtjSXh6UGtqUlV1TVZ5YjhsbnhfNjBRWlFiVGRXNUpFRkZIVWpnU3lJMTlTV2taZExPMlk1YjNKS09yT0J6NjRZcnFETXN6NG1vbjB5bzlmbDdQcHc1THFXZnhVUVdEX0VXOHBNRDVxajl0aFVn?oc=5",
-     "published": "2026-12-09T00:50:00+00:00",
-     "outlet": "AP News",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "The Guardian",
-       "title": "Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXB3dTM2Q2dQU2lxYktEazI5Q2FPM2NVUmxmQllOQ1YxTGxwdWNCcDBSeUtXTGg2dlUxRW1iYl85UDA1elBhb0toeVhwSThrR0h2ZjlaSkJkakRjYUthSFAyOEpJWFZITGdCVFJsU3pfT1J3dGZEeUxrX3BWV2RjdkVR?oc=5"
-      },
-      {
-       "outlet": "The Washington Post",
-       "title": "Pelosi bids farewell to Congress after nearly 40 years in the House",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWk0X0pfeVMzZnplbWE4OFdMVlduUlhZQnA0WjJIT3B6Y1ZGVjFXZFdkX2o4UXgxZHBjeDRaLVdoZEsyQl8zSVFCSzNiak5NNnJmLXNFMGtiS3ZFY1ZjaFVPa1JvUnFPeEhyam5hZ3FILURtWXlfMHpmVHR5cnpqQWtxRm9GcFdKdzBlTFU5eVpKdUNDQjBCR0w5REYzS2RCNVdWUlZ0V2RSVFF3RGc?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5",
-     "published": "2026-12-08T23:55:00+00:00",
-     "outlet": "The Guardian",
-     "coverage": 5,
-     "related": [
       {
        "outlet": "The Hill",
-       "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTZnOTNIT2xYbkcyeUZNX1g1RGhvSFgweHFNdHBWcG12MzQ0bFNNQXF4eUd2X1dxbVlKYW1ZdmlybWZRWVhyemFMM2E5Q3phQ1dWNHNfeFJSNHYxU3FzbjZPbzJZY0g4X0pjTHowQzlKOTd0X1BjaEZDMGJYOVZXcmtYWdIBiAFBVV95cUxNN1pXSjh5aU03SUZzZUkwbDlmQlZvWU4yNF9KUVRSdXRPRlBFdS1ub3BjOVB3UkRreVFOMXZCQXlKREhTVHFnVWkySmdQak1YX0d6SHBpZ1g3QXN0YV9VN0hIT3o3cWhwR1dXYXQyeXBrTTM2WmxZTFQ2aEtjSEJMRXA4amNYejNF?oc=5"
+       "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5"
+      }
+     ],
+     "direct": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+    },
+    {
+     "title": "House passes bill that would ban lawmakers from buying stocks",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZRllrSXg0WUtQZDRiTXByUmwtdmtrVmFuV1FWblVidDZfU2tHV3ZrVUhFN1pzdkYzWFdpOXN3SDZYV1NaWkluc0RuQXBiZzBwM1FNVzlOV1pMTmhwaElMSmh5eG9LUHQyQnY2MGRFQWxyTTNhX0JrRmh5cw?oc=5",
+     "published": "2026-12-10T02:07:07+00:00",
+     "outlet": "NPR",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "Yahoo Finance",
+       "title": "House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON1NEclpaUk1RT2hsM25mQ05SaUxTQXJ6OGx5ajhCN0pBcVVFcU5sdzZYUVdOdXZwY0l6VnJZc1VncUlGN3ROZFUxQkFJdlE2ZFlfQnZwc3R4Ymo0OFI1eTRsQTFsVzlNVWZmNTdyR00wQU95U3dzaHpsRFNlWXJIdDUyNjZMU19LWGFIamg2aVhDNUE2XzRrN0tUV3U1NzZBeUFwTjB5UkdsbVdMQjdqSlp0ZlVBZktRdVNiT3pLcXZNN0Y3NlNZQXpWdWtlRXJEUHNWalJhZVgtVlFuUWRYSEFBWEU4YVNoTWtSSkRHTElIdw?oc=5"
       },
       {
-       "outlet": "Semafor",
-       "title": "Senators to vote on Saudi nuclear deal",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkIyLUZ6NVdEa1FWUE5HMUlTVTVaeW9VdlBpNWZSZEZmVFRSdVZJUDNIdzV4ckhocko0eEhteVMxQnFUQlU4VWs5RDBvVUtNc0F3U3FRa0JmanRjT3J4a1dXdGl4UmRYYnFuR0dnWE5tbnJlSURyVnRMUXRVSWdxeFFKTDl1NUta?oc=5"
+       "outlet": "CNBC",
+       "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUOTlCbzBmb194M3hCV21zbmdDTUVmT0o4c20tUzg2X3RoeDhCV3VMMmJBUGhlM3B4UVkxeVRiZF94SlBPQ0dfcHU1bk1fR25reDVmcWhjVWtMUmQwRXRteFQ5bWhJMmZHdlhLcEVYOUZ2aHVXX2RR0gF8QVVfeXFMUDZHeHZWNS1UMTRDU1p0THlOV0xVMjZlOEY1OTU5d2pvcHJBdlUyRTVSOFgxLUxxRnJpSjNLZl92b0xqa3RJUFl3NzA2MUtpRU9rNHd4Y0dkQWtudXVuT3pPSXBSTGVuQVhabjBrcFdVY0JsQ3hiVjdSR0ctYQ?oc=5"
       }
      ]
     },
     {
-     "title": "Trump's communications director to leave White House in new year",
-     "summary": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUYlgwYkhualV6Vk5fSjUxQ3NBV1pmTGJPZC14ektra1M4WDFEdkItdndOMGhGeWlZUko1NnVzVjNvdUJ1cUtZYXZCX2lST2w0MnR6U0QxbXdTdVMxZ3duTmJ4bnZ6VjRZVHFQaFdMVkpodTZqdVBualN0Q0k?oc=5",
-     "published": "2026-12-09T00:56:27+00:00",
-     "outlet": "Axios",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "The New York Times",
-       "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGFKczV2cFJUcXRCc0d5QjdEVjgxRVhxWEI3RnFqZGtCU3lYdXRIMlI5NUtGbXhoN2tiLTR2ajdKOW1xc0FjLWVFNnhNWC14SzFGN3c3QWlnWUpHblU3M2V0alVxalpxWWwwRkhrcUNxREpPSFdJbXFYalFwMDJBMzJLeF95UU1IOXZuOXp3NE9GMlN0UmdCckhjWjd4bVJrNkh1Q0JR?oc=5"
-      },
-      {
-       "outlet": "Le Monde.fr",
-       "title": "Trump's communications chief announces he is leaving White House",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeG1RMDZIOEdJRVlSTnZHdHRIekFiWllURDdGUVNZNHdUOEJ5eXh4eXpqbXI3UXRGNWVCWVZSMTk0c0s4ZDRNVURxTG5KdkptZzd0elQ3aGF0T0pWTkJ6Q3RjTEp5LXlKR2E0R1hCUEFNVGQ3b1Vjdm9taGtDZndEb0ZocUJNQ1FJT005el9LQzRoN3lVWTJLVTV6OFhlQ1VmN1lFZl9ZMDVGNl9yd2lKRGNOeV9CN1I3OVdqaGJRUnZ6bWRPc0o2MzlCV1Jxd0hFdUdtNQ?oc=5"
-      }
-     ],
-     "direct": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html"
+     "title": "Sen. Mitch McConnell speaks on Senate floor for first time since hospitalization",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSktybUlUU2lhTFhlM2RCb1ZZNEtiYVgyUjdTeUlPV2FPdFlGaWlnc1A0Y2FIYU9zM0RyQXJnOElZOVNUa1JXUTJldDd0aEs0ZzJsSU00X0JzaHc3WmZncVR6cXR1STJ4TEZEMGNseWt2ZXNmQWs3V04wRjNhUDdOdjJxTjRJTC16bTloSFpJM0hyam9t?oc=5",
+     "published": "2026-12-10T04:02:00+00:00",
+     "outlet": "WLKY",
+     "coverage": 1,
+     "related": []
     },
     {
-     "title": "House GOP releases $1.15 trillion defense policy bill",
+     "title": "Congress drops Pentagon request to rename Defense Department to Department of War",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zMEpTcXBQMDE0NjV2TVhmQk1yZ01rUVlycVVnNFJlYUxScDFJQlduNFBYNXdzc1dBNTN4b0FxWkw1QUdTb3BKMWVyOTRoQnh4aFhSUFAwTUdsZDlMNjFWWjF5c3Z0NnNGdXByTTJPQ0dOUG41bEpfaXFQWdIBgAFBVV95cUxORENGUWV2bC05RFIxd05mcU9ySFA1NE9VRGYxSFpUek42V0dRZkxaWDRkMnVobXZua3R3Ull3MGI0QVpaYlNLekpqWXRZSC1LUEZTcjZsY1pXeS1NeUZOdFktcUVVV1Q1SUNfc2ktelFqWHdKZmEzQW5lUUFYU2YyQQ?oc=5",
-     "published": "2026-12-09T01:02:00+00:00",
-     "outlet": "The Hill",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1prZDNnZGlPeEYxS3plMDVhdllOUGdzY2tZWGloRW5YT25WRzFhTl9uZjBvN1dqOFhjUjV2R0dCMW1Id0NtLTZfcjZTZ084emdFTXl3S1F2NnNrd1BUYWktdUc4RWV2YjVGSTdpbDlhakxnNWs5LVBJWlRBNTlLMkV2SXRtSlZraXV1QThJQWNnRUVoZ1dDeGp3bjFPLVB1T0lkXzh5ejQ5Z2RhM3BqMTdWMGRsMkNrVjluLXRreG1YcjVibDNuVXMyWVBtSXZPVXRVUTU1MjJVNl9MLWNB?oc=5",
+     "published": "2026-12-09T21:01:58+00:00",
+     "outlet": "Military Times",
      "coverage": 5,
      "related": [
       {
@@ -253,68 +232,88 @@
       },
       {
        "outlet": "Politico",
-       "title": "Congress dumps Trump’s plan for War Department renaming",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmRSZUtvU2hoeDhBVDN3Wm4zN18zQkJIS1hPYkZIS3dSTVVfWUlrUUVibEhjcXlUVFlFMWU0bU1BM3hHTms0V2RQbDJPTW5ISGtma2dMLU5lUURtT2h1Mnh6UXd0WnVLcHMzYmFWX0tWcE55dmFjT29CYmltQTFGcnV5aEFDVXZZVkw3VW5HaGRMUXN2NzItd2RSYmNaajMwMnBhNkhOVFFTNTlzUm5fWWp3T0lxR25UWEtxczNB?oc=5"
+       "title": "Dems want Iran limits to move forward with stuck defense policy bill",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzB0b1UxWjdQb3k1NUxjVGRnZXQwMjVCS0FNSHRZclJQaGxfNVlQY1J5Y2JBQjhzbGFyT2IySHFJZ1NiS1BkRF9WREFVa1d1dWIzenlueUlEM2NXcEMwdjRsZmUxdHhZMV9rOFNVcGdraWxKWFRwR0U4Nkl1OVZZdzRYeC1ta1F2YVE?oc=5"
       }
      ]
     },
     {
-     "title": "Kenyan court nullifies $2.5B 'America First' health deal with Trump administration",
+     "title": "Gallego says he thinks Huang perjured himself: ‘Doesn’t ring true’",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3g0ZUVtWHQyMDdhUUJtSzltVFhKd2lHTTN5dXNUY083eVRQcDU3WS15eDNIdmJKSXZHSEsxOFh6RUtaS3lEQkppSW1TSHIyOXhaSmxWUEFsMFFMdlVBNG04NGwyRm84LWM2STF4ZVFPcTUzV2EzVEw0OVlSX3dUU3VFLUtmeWtVeG5qRUtyOWJXcFF3MlNySkI3RmVqZmY3b1RycFZlTmtzZjN5UXUwN29hU1U0QQ?oc=5",
-     "published": "2026-12-08T19:03:40+00:00",
-     "outlet": "PBS",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamJkSGxYTjVwcXk0VkFid0lYWE5TeTc4Tk9vdVYyeGRLWVNfb2c0dEtwcEg4ekxQc0RDRV9FQkJjMDdJdHVSaktiN3lxY1NNNWREZFhSRXNkZXpIMjJsRHcteThPbldSaHVqblZidFpIeFkwdWVrUzNrT3lSQUI4TdIBhgFBVV95cUxQQUpsWU9nd0tTcjBlcDZTYlFPTlZyd3hJekxMOGUtclYyc2FoQXE1cFJueEVuQVp4MTl5Tm9mQ1JxT1dZcFhUYmY2cGc1bHFKZEtfYmxZSjJpRDlnSFJxdlpRbU5yWEtYbXhRYlI5aXlzQjdQWGVfdjdCY09uMWtxRERXMzlrQQ?oc=5",
+     "published": "2026-12-09T20:07:00+00:00",
+     "outlet": "The Hill",
      "coverage": 5,
      "related": [
       {
-       "outlet": "BBC",
-       "title": "Kenya-US health deal: Court rules Trump's $2.5bn health agreement unconstitutional",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQYXRVZElOZkVzMlowR1U3MkhBU2tidnlCUnJmeGNFSkhiTHhPV2stMzk5bDctaXcya09hWHNHbFRKQ1drTkJwT1ZlYzJja3JSUGpveUFJWmN6Q1E?oc=5"
+       "outlet": "Politico",
+       "title": "‘Something doesn't add up’: Congress isn’t even close to done with Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHA5MzF6M2twZ3lkYi1VemlFbVo0Nnd0Z1hYcWRfSGRkUGxBZWhQREJIa3c4UVQtZGYwYUE4b0hjVlV1T2tOdGw0Q0JTYTNRazhGTE5YVEkxRkV5ZmlIYWNvNGJMWEJXWDA0U0lDYmllU3FId0V4WWVMaEgtc2syX2dGSTlSSGJNdUxrS096QjlySmkycks3Y04ya2dYeHZqVWhLNXhEMHNjT0Rsa21FbFFhZHVONXNBS09vaUtvSnQ4QQ?oc=5"
       },
       {
-       "outlet": "Reuters",
-       "title": "Kenyan court voids US health funding pact for contravening the constitution",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3dmNUJ3U3VVc3BQTGZ6OVhfSlNQcWpSLXg3YUJocEQ1OVJYMHBUNEpwTXdaem1JV0NwWllPQ3pHY0toWmd2NU5KNUNmZzZQYWN1alZmNlpXNlJwbmNoNlhVRzhySzhhT1ltQUFkQjhzZGdDYXAxR3FQTkI5VWpqbEVhQ0gxU2duZ3dkd3RxREtKSGJuX2toZWJ1eGxFSHctUUM4dlVUR2NYb2NVUEc4cmFmLTh4dUpNaW9HOFdkb1ZLQmtrdE8zTHBLYWxxUng3Q3VNdGJxRkRIZms?oc=5"
+       "outlet": "CNBC",
+       "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5"
       }
      ]
     },
     {
-     "title": "Netanyahu-backed proposal cut from Pentagon policy bill",
+     "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmFrOURfRHA2OUtqX2sxTzBBdF9mdlZ4Z1dVOTAxMG5XUXYxMWl5aGMwdjJWYnFZT0MxS2ZDRktpTVoxWmFVOU1wc1JUai1uTWFPeWJYSS1WSUVBaWFHUDFXOTNRQ1BBcldTRVppaE9nVjdaRXdMUlFkc1BIdy05VXRUclhTZ01iNGhJTzVUOFlvN0QxNldJcEVCb0NhQVRERFZsTGZ3WW5XRk8xT0NNNGNrVWE4VnhTWXFzTA?oc=5",
-     "published": "2026-12-09T03:58:00+00:00",
-     "outlet": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1JNT2l4NGhuUlVNZ0NwSDI1S1lFOGMwV2pnU2dCaWRSTGdERzRhMGNjT0R0V1dMNnFaU1R0c0dtVEZhMGJUY3RaQUw1UUczLVNSejB0eThBLWVpY3lXdjRVTTVMR1J1dnQwc2JSQU0xTTFVeEJFS0NTa2dDMkQwdnV4UXdQQ1pieFF4ZUo0S3R1bVlTZ0ZYTkFodUNVaVdvX05Vc3dpSlZFWXdaRVNMekxJNnltSUxQZElpeQ?oc=5",
+     "published": "2026-12-09T22:02:16+00:00",
+     "outlet": "The Hollywood Reporter",
      "coverage": 5,
      "related": [
       {
-       "outlet": "Reuters",
-       "title": "US-Israel integration measures dropped from defense bill, sources say",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFp1RUd1NGpDRWE0VThrYm5XYUUtVlE1QW9Db1Z1QmRxMHlXeDFoOGV5RlBiTWNHajZvcURFeXYyeU9ubDRya2lhYUtsemJ0UXpqby1HcVctcjEzUkRrdkd6VHNMbHlfYjIxMlJRNHRvaUw3bHZTbTVKeC1PTnFXcGtGajRpdzJmRjBRc2V6NHRuelRZcm5FT25LRDN6UnZFekJodFRkclJBcllR?oc=5"
+       "outlet": "Politico",
+       "title": "Hollywood hits a wall in DC, digs in for 2027 tax-credit fight",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlRTMDk3RkNQSTRmZGV5eTNuLS02OFpSeWEyNzd4SmQwaXFHS05VSlBSNzJhQ1Y1RWVIbGcyS0ROTE80YWxIXzhtOHU0S0labnlJUHFmQmMzUm95VlZUOF96dDM5QWZYZEh1V2Q3R0x6TWxpdjdfUE5oa2s3c1hRYXhJVUs4dw?oc=5"
       },
       {
-       "outlet": "The Times of Israel",
-       "title": "Report: US lawmakers poised to reject effort to expand security cooperation with Israel",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQanNyMmJjRFJWUWFrU3NMdHFob3hqMDJOSEs5dkNhUXpORTMzZ3Q5WnJnRDJQVkotS2FwaTBodnNJRlNPLWJMb1RncVRxeEpRQ3ZlNTN5VkpxUVlZVGE4QWtCbFhMR1VfRGEwb0Y2SllFWXFYZmtTdEUwQm5vV1lfQ3JqRG9nQVRYelBRbk1uZ09URzRjWGhOcXlJdGQzUUxua2tYZDl1SUpiTFp4TW8xd01BNnBCeWdXbHpzU3BvcDVJcXh6cGpuUEMxNXM?oc=5"
+       "outlet": "Variety",
+       "title": "Ron Howard, Taylor Sheridan, Sean Astin to Testify on Hollywood Tax Credit",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWw4QXNhS3NKMHctSFdGQmctRzNqZGltQ2R6NjdSMU1scVYxTG1rcEJkWHNjWWZhV040clIwYmlYRERYZGlaLW0xYV9iMWVXZlJKbEh6Q0pFanJnZmQ0bjVrLThhZW5BaHdIWC1RQU15MVJ1WW9PWmpEZ25rd0p1RS1SUHk2VUFUdjZZekM3RUI1QktoV3QtYjZYX0FHRGRmTTdRUi1kZFZmaGlQZ3NzZzlEaFY?oc=5"
       }
      ]
     },
     {
-     "title": "Trump administration lets agencies offer nondisclosure certification in effort to curb media leaks",
+     "title": "Nancy Pelosi Left Congress With a Big Request",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUo3MFFnbzdHemZxWk1TWHNvYlRNRXlPUjNXeHVVeFpNaFJRczc0NmI4UUJfcUlZdjM5dGxwSVVOdzEwbWpwOG1xRFNnT1pneXZQclRKNmJOT2p0SFRHTWlSd0dKWWE2bEItaTk2REtfQ1RNc08ydGVXTXVramRQNndvdndIQlhpeV9YdnFiS3VPQUpVTExCUkhUb0o0TkJpZUE?oc=5",
-     "published": "2026-12-08T20:41:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVZcXpBUXBQd3BzNy0xcG5JeTV2V09BZWZSam1iSUl1RDltVFdYU01yTEJLUU1rZWdJZHFtOE9NM1ZTcUFwQzZLdFEtTU1FeVBVZ0VEVmN0MnpUMlZwMXlPTWZaNUU4MHV5T182UFl5djZrMFhZVmdoNXhNTDkwU3hjV1BGSkM0S3A0cWp5NkVOY09BOEE?oc=5",
+     "published": "2026-12-09T17:08:49+00:00",
+     "outlet": "The Cut",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "The New York Times",
+       "title": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0dmTDE4VkZTZ0RURUhpM3BFSjN5SlpwcnR3bFdTb2ZyZlFpdWdWNktfcnlKX1I1cWVyMVNVSGJCWWpKUzd2Rm9uX0szU0ZkaDhOQ2RHQy1RV1ItWlplSXI2TlZPaGVKTkJ0S21fenhpNWwxOXdyTFdCZXNRUU82TXNBa040NDRnM3ZQeTl0QldkZw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Pelosi urges Democrats to \"fundamentally change how our country works\" in farewell speech",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUzFETXd1N2JlLVhkMmJ4Wm1Lb1FyVFRlZFpmQkN4NmRBMW9uZ1Nqc1cyZ1QxdFh2OFJremRKUzNsbHZrMmlRRWFZVUpuUTVNSkxEZUdjd3I2Q01rNWVUVXItRGtSMlBEMldjUjEwNjhxWlB6VGlNYUV5cjVHNG1odEwxY2ZXTFpWLVVodw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+     "published": "2026-12-10T00:29:00+00:00",
      "outlet": "AP News",
      "coverage": 5,
      "related": [
       {
-       "outlet": "The Washington Post",
-       "title": "Trump administration retreats from sweeping NDA proposal for federal workers",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2tQOEI5M2szeHVSdXpiUEQtRDQzZGEyVlhQVXN6d2l1OXVxZDBZM3AySmpDbi1TSGRzbExNZmhrczVpbXhUTzhhRjJ2SDhueEJUQTBnXzFDYmtfNk82ZG5hSDRsczVFVFNBTndHMUVDWmJnQ1VJYm5jUS1ZaFlucEpicGdpSGl2eFJGQ3Fpbk1TTF9tdkVtV1VfbmV0WjFkNThEMzE0ZjE1czlORXhVN2NPY25nSFBpV0Fz?oc=5"
+       "outlet": "The Guardian",
+       "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1QzdDFXLTVFS0VocTVVTVFLa0tNVEo5N3NFNWZySjhEMXVpc2diSmZCeFdtS3Zub3ZRM3VCUkR4WDF6N213enZEa1lmY0xHM3g1TUJ4MFg0V2laeV9ITkw3UFBNME5GYk82SzYxbFhMUkZlTnJ3Wnk5aExlUXNmQW1tSVVlVlBxSnY2XzFNaWVWeldaYU44QjVxbw?oc=5"
       },
       {
-       "outlet": "The Hill",
-       "title": "White House advances NDA for federal employees amid leak concerns",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEpORTN6cmxUd3RDOXNlejJVajBnWXJQZDI1TFcwYmR5YzczMURBWnlyRlNBb0p2YldMVko4V184Vm0yeEwyaXgxMnQxMVBwaF9jY0ZjY2dldWstcFpFTGhJZTRmazgzWFZzTmJ5ZUp1b2dicHdHRGhuRUxGbzlyaERKQzBqVmFnUEHSAY8BQVVfeXFMTS1ENk96TC1mellteVZaR1JDWlNIRV9FVnpjYzg0Y0JXSjhTSVQ5Y3J4aXBicHBNbEZfc0p1RktKbkdSZW0yZlJSNl9fWW5Lb202eUcxQ0R3NUlRYTF6dHpxMUdBZmROY0hSZ1Atd2V2bUdjZ3lQU2FlR0hEaXRUeDRsYUhZS2pJZENIdWVRSzg?oc=5"
+       "outlet": "Newsweek",
+       "title": "Canada Sets Out New Terms for Relationship With Trump’s America",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHN5Y2U1NVN3WUc1WGNWTmFFTmp1TkJ1dzMxS2JDVzhmN1Q5OXlObG9jclR6dkJqZXgzeGt2MU11UUdaZFFIUi14M25kazJ6YVU4M1VlTUhKRjZCdzFvbWFVT29YbmczSlJyM25zZzZvOEpyT3NTTHNvQTN4Tklzb0Rid3l6eWt1WElSODgzMWk?oc=5"
       }
      ]
     }
@@ -328,163 +327,163 @@
    "source": "Google News",
    "items": [
     {
-     "title": "Super Micro股价下跌，此前英伟达芯片走私案追加起诉一名高管",
+     "title": "中国企业寻求在美国租用英伟达芯片算力，以绕开出口管制",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoTDd5Tkt3WXJZWlkyMXhrMGpjR1gwNjdVR0EzRDF5bkdBQjAwcDc5RUhwWVItZXNzVlE3WWhueG1oRHA3X3BuOGtoYWwyYjJuRzVoZ25ZQWJrNTJ1?oc=5",
-     "published": "2026-12-09T02:58:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVEdMZ3ByYzhzUDFwWm9nb3BmeDFwelJvaUxDekV3UDdqamJiNHBhQ2czYW9kUm16ZDdUNTBHZHhmeU1jTEFTWEQxM3l4X0x6WWUxVE5JejIxVFdaLWZCSTk4SGo1dUs3VGlGOGZELTVZLW5xM3R3b255SHpkN2ZMSXc5VTRDczBxeXBsd2JoSjIwM2tyNDhoN2RvNnFROHJJR3dURzQxSko0Z0wxZVl1ZDE1WGJfMng4RFRqNHVncjRDbkdZUC1DSkhPLTVkSzdLYnpvRjZBYjdCWGlEV2pPVGRPSS1UYlNQODNoRmpVT3JZdllocHN1YjkzMXRVRno4M1lrZzJibVFiLTR1bEdjTnJubmZ5bTRoY3BnMmM2X2NGX0J6NzNTTFkwbjFLVmVSbHpydnY5b2RCQkh0cnBnWFBsTVh1UWlRU2dZT3ZrVDc0eG5aRFFST0ozZ1M0OTNTT3l6TmVMMFRPa0d2TmVXel9LUVROWEdZMXc0?oc=5",
+     "published": "2026-12-10T05:53:00+00:00",
      "outlet": "华尔街日报中文网",
      "coverage": 5,
      "related": [
       {
-       "outlet": "BBC",
-       "title": "美国起诉 Megaspeed 关联人士 涉对华转运上十亿元 Nvidia 芯片",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4Mms?oc=5"
+       "outlet": "美国之音",
+       "title": "美参众两院《国防授权法案》草案纳入三大措施打击高端芯片流入中国",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcDFFQ3g0VnRfVlFNRk9rREJVeDNlUm1CeDdDU3pOS015WE84RHltRF9OMmkxQzRVc0sxUWhreU9XVjVlU3FsUXZaQTZfdGdoWHZQbUdOZDFQS2tsay1lY3pTVGJaam1pOExFanQ4NWRPc0p3X1htRzdBel9mOFg5eHA1Q01sOUJ0aTcxaEdNVXg1dXpyQzh0RmRBTHJBVWljU2g1SW5VSFZvbDY1Zy1VWVN5NkpHMFg3Q2RTeHJsV01QOHByZVB1NndYbTVsTmfSAdIBQVVfeXFMUFB0SVdUX3JrQUtsajJoQ3h2aGhKT1lmR0puVUZWMkN4TU4yY0JyU0twOVk5Zzg3Z2kyVjlFN1VSenpsM3RaY2x6LUhiTFdrZTFCUllOUjFaT1h2T1JNMFFJWl9FTTlEaGFOUEdGckR2azQ1M3BPM3Zqb3ZQTW44V3hFbF9BWURvTDE3bkpQYXhnSnNsSEMwT0duZ3hLc1I2aDFYbHNmdWs2akZETkgtSXBxbzNQQXp1RHR0Q2xKQkVCRWpqTU1RMmZBMWVUMTBoVTVn?oc=5"
       },
       {
-       "outlet": "美国之音",
-       "title": "美国指控三人串谋将英伟达超级智能技术非法转运中国",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2pSYVVUSk1jMkZaQWtfeDdUNnNrbkpGdlFCRXA4cjB6b0QxVUY3ajd2SVFhNHZsY05nR1ZZaWdvWFhHSmJJZ09LZXJSRmdncnVBWUlhaWhnT193RnJnaXYzT29zWUJLdU1rcEFXYTZ0NWJvaUtHUXFMUjFIc1U5NkZ1Rndyc2lEVU1lNzhNWm0wazhoaG5WaVdrZXVpdkRkT0c2MjBVeG1wQkJZdFJ5RzFNY3FrZ1Fr0gG7AUFVX3lxTFBOdk5McnJvdVVWSk56VlI4TXZfT0xHZXNVNVVRNEZ4djgxTWNYOU9zbkpqM21pRWVKc3RNN2YteGhfS1BUSEVWN1VXNXpxNnA5U1ZKbTZPaGFyNEFBeUxDTDNiQUJOcWVoSUhTaHFPU09NTVd4aU8wMmw5UE9vM2N1cjdLODFOV1M0b3VTckJxMlZYakVKekdqcnhjNlZ0dkFnZUR1dk9jaml6dmFIamlHYTdkVHBLNEhpT1E?oc=5"
+       "outlet": "新浪网",
+       "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9la21UTjRBTGdlc0JhSmJPZmZOSzNIWG45RWN4MHAtWmdTcWxLQlQtYVFHNzBtTnh6eHV1MndpbHRsb0VYc0dZZmpzSQ?oc=5"
       }
      ]
     },
     {
-     "title": "国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和PPI数据",
-     "summary": "据国家统计局网站消息，2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价…",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkFJMWtGREx1ak9sbC16Wmh3Nmhvd0xxdUxwNGZTTWMwbmRrOGVBUVA2Ty1LNl9LT2JEQm5RRWIyWlJ6eTNZRTl5U0drU1pQMDh0MFFqdW9LTmtId0treE56WjNyMlFfYmN5VWVScDlfT1hYUW5JemJJY2p5OU96TlM4TVhOQnl6?oc=5",
-     "published": "2026-12-09T01:41:05+00:00",
-     "outlet": "新华网",
+     "title": "金融支持激发县域消费活力",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42MWx2cG0wMWZUNW16aDVKcDdUNUIxVDBZZWVlYzVpM1ZCdnJOUU1yRk15djV5NWoxTGktZ3pkakM4enZHR21pYmtsbTNlQkJqeXpOcDVfZG1nUUY3ZVV6ay1SdFI1U2pRWGhDS3BB?oc=5",
+     "published": "2026-12-09T23:40:00+00:00",
+     "outlet": "人民网财经",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "经济频道",
+       "title": "老乡在家门口就能买到好货（大数据观察·县域消费）",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Mk0yR2pGVUxoS3NGZG51SGs3dFJsd3oyWDlLWV9TaXZIUklnU0xKaDlVRF9XcXdDT3BXX0ZRbW4wRHkxR1VMdW05dmtkS1NCYUVDZVY3YjFabVJrdU15bUZ2eEtTVDZoM0E4S0JjWmFkVEZ4MzByakdBTQ?oc=5"
+      },
+      {
+       "outlet": "中国青年网",
+       "title": "“文旅+”“体育+”“民俗+”，特色场景加速涌现 广袤县域，消费更融合（大数据观察·县域消费）",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeFBvOGtkV2tiMjliSnA4Tk95cDNtQzJ5b29qQWp2dnM1WWhWcG16XzlaX18yekVLRWNLeEVKTmstYWtrSU5oRFVidl8wNFhwV2s0ZW5yV1RhVlpnaWM2SkVscC0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "美联储如期加息后亚太股市反弹 AI芯片需求韧性获验证",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FbXlISGh6YmpZazNablVzcjMtbXJSQURHOHVlUktYcDdlZk41ZFJQRlZUREFEVjJkbzZqblJUOW9CQklTWWtSVEFaNEgxRzFzMTJjRWZn?oc=5",
+     "published": "2026-12-10T02:53:07+00:00",
+     "outlet": "中财网",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "凤凰网",
+       "title": "美联储主席沃什犯了几个错？",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xdzBpb0tjdTJVbGl5ejVLUnE0ZVZMUXZCV25WMHZGYUFXWFJ5dEFtRWRjdG45RFJuOUpSUUMyRUVLem83NEtrNTFXcTE?oc=5"
+      },
+      {
+       "outlet": "ThePaper.cn",
+       "title": "美联储加息，加的哪门子息？",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZR2pFam4xeGNFSXVKdXlMSHVyRHRsV1hpRUVvOWZHaU10bHcwX1ZRQ3RJc2Q0S051SUJ3QW5KczVOSnZPT1o5Y2VSeTlneUNSMk5hVlhGSnN4UVZBSkViQVBLQXU1MHY4NWRmdG1DUUZfUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "现货黄金从日内低点反弹至3800美元/盎司，日内下跌0.84%",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xbndDVkJLRnNNM0drcm1Na1UtenhhR0s3QXFNRk1WWTBOZGU3TFBfVEw2aXNIQXl6TVlCdC1nUm41WHQ4aFVOTVBqUlVMQzZ4NUoxWndremQ5WUNFWWc?oc=5",
+     "published": "2026-12-10T05:12:34+00:00",
+     "outlet": "同花顺财经",
      "coverage": 4,
+     "related": [
+      {
+       "outlet": "凤凰网江西",
+       "title": "@赣州车主，2027年车船税新规来了，优惠有变化",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55VEpMbkVRVkl6OGllY1RkaWJGRjQ1SVhVUF9wMU5MX09kSGwyenhEbmszclM1c0Y2aXNKbjZSbFlVWXQtZjdDSTN3?oc=5"
+      },
+      {
+       "outlet": "新浪财经",
+       "title": "EBC环球焦点丨黄金回落，投资者权衡美联储政策走向",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zandzaG9LRC0xT2dkaDk1dzQ4allDZlp0RnI2MlVOOWNBZm4xSUdicXgzWUUxMkpHOTVtNDUySmRWVEQyUlRvOEpWQ2pjWXV0TFI3bHlYQ0NDTXZkSGx4X2lYTkVqMzlIQ0lkQVp3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "中国经济在攻坚克难中稳健前行",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KRkZ5UzZuTGg4SEFXSGR4bnNwUUdnZWhmSTF2Skc2MGZnZ0VtVE9HcFFhY25ieHBSZnpNNUs2d1EybXN4RE4xSDhacXlqT0k2ajlxV2QyLU1SenBSSWJCaWpzRXlleDJYSno3bjIxOHRFektKazA2WXdn?oc=5",
+     "published": "2026-12-10T06:26:00+00:00",
+     "outlet": "中国网",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "北京市人民政府门户网站",
+       "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1NE84NmlEMzRtcTg4TThmYWlVcVlhZmYyZ1Y1RVZodVA5TmN1TEQ4TGxjWHR0b0FCdGRUSHluUzB6VTJFdWxkalRrWDhWeVdOVV96LUs1a0pHd3NyOTVRYnp1LU51b3pBVWZuWEpNVEltWk5RU0E?oc=5"
+      },
+      {
+       "outlet": "央视网",
+       "title": "一见·开局之年，经济稳健前行的方法论",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hcU9UNmNQSFNLdUdVd3JNY3UwM1VsTmpvRWdWSVl1d3ZVQy1QalpSeU9KWXJjLVFpYklvaDBRdEluZzlleHBRZ2lhZHduZ3VnZzlFd3doT0x1d0dvU1dIa1R5N3BhYkxaSWJxOXJsQkNmZGYtQVF6TA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "A股午评：大奇迹日，超5100只个股飘红，三大指数集体大涨；半导体爆发，存储芯片集体走强，白酒、通信设备上涨；油气、银行下跌",
+     "summary": "A股收评：超4600只个股飘红，三大指数集体收涨；餐饮旅游大涨，半导体、贵金属、地产上涨，免税店、白酒、乳业概念爆发；石油天然气领跌",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15d29BTDNIanh2ckpWMHVTRm5Ya0FueF9SWFJOTW1adkpRbjl2UXl4ZVJPOFBGdmhvV1RKUGozZ25BaUxvdldUODJIU1lHSTZpRDA0ZlhxclRmQ0tqZXN4Sg?oc=5",
+     "published": "2026-12-10T03:40:00+00:00",
+     "outlet": "ThePaper.cn",
+     "coverage": 5,
      "related": [
       {
        "outlet": "财联社",
-       "title": "国家统计局：11月份CPI同比上涨0.6% PPI同比上涨5.3%",
-       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MNEs5cDl6R29aSDJtbzdBRjhNdXVvX2JFd0lhbld3bW5rSVdsTkVuZjlKem9YNG9SODFJTWh5ak5QaENyamY4Yw?oc=5"
+       "title": "15:01:39【收评：科创50指数冲高回落涨0.44% 全市场超4600股飘红】",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xd1lQdW1EbjM1R2xjSEtWRFU3UTdJZ0w3ZnI0WGtSS05KaG9JWjV2XzdHR2V2S1dydUM2ZjNvYU5odG84Rk1GaQ?oc=5"
       },
       {
-       "outlet": "凤凰网",
-       "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
-       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ITjM2Z0pyb2pBakZNVy1fVG8xWWdUZ2hST3RMVWpJdS0zRnNNZnFKdG9OVEM3T0VOUXlJTEdLVGc0TndNTHVTTnN6NXY?oc=5"
+       "outlet": "凤凰网财经",
+       "title": "历史天量，资金大举入场",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Cdy1NcW45QmNrLXQyUmpHYUJXU3FYTmt3bXVHemo1ajZ3bldibTkxNUw5VWdQdDExaXVsQ3FHSEcwcUx5Vnp5cUFPY1VaTFl0?oc=5"
       }
      ],
-     "direct": "https://www.chinanews.com.cn/cj/2026/12-09/10745289.shtml"
+     "direct": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml"
     },
     {
-     "title": "美联储正酝酿飓风式轮回收割风暴 加息路径分歧加剧不确定性",
+     "title": "抗量子密码新业务尚未产生收入 电科网安(002268)盘中涨超5%",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBabmtDLXZIeGRVZTgwcHpOSE05WWs4U04yR3F1U0tuR2pHUUpZRVhuRFAtTzZiWjlrSFIxX01oMXNTdmhWV2d5TU9jVnBuYkRjRzQ5b2pVSTN1M1NydWFBZnJBT0NGY24xNnlnOE92Wkc?oc=5",
-     "published": "2026-12-09T00:59:09+00:00",
-     "outlet": "中华军事",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "新浪财经_金融信息服务商",
-       "title": "美联储议息周最大悬念：明年加息多少？降不降息？",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXpLWDI3eXFnVVBHbTZTalIxZXZrcVd1V0dZYmVrZ21JQ0hNaFdIbXBDRUlkUVlaTWxqcjZVWFRwc3dHbGFBRzJsVk80dDJRY1gtUWd4S1k0aWx5TGdVaWJXYktBaVYzX1p0UFZxNXVYZUpTUm5oM1Z6bWtWS2pEa0luekF5ZE5nQ0o1am0wUnRpYTBVemhQUA?oc=5"
-      },
-      {
-       "outlet": "凤凰网",
-       "title": "通胀没降、失业率反创两年新低，美联储预计本周再度被迫加息",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RMXA1dFlVSkl6NDB3bkdVNFpYNktOb0E1TjVVTlRiSlpWdGhwV3RodmlPSWQ5X25kc3RyTnV6d01VMXVIWThFTDVOMUxHNThsYlE?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "08:47:19【两市融资余额增加73.42亿元】",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiQUhtTDRNRjFQWUJUcWVOa0pmQnVGUnFtWXdPaTZ6U3pRbDd2YjNmdzFlZ2ZFRF95UVFuUjRzeWJoejZRbUtlZA?oc=5",
-     "published": "2026-12-09T00:47:19+00:00",
-     "outlet": "财联社",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "凤凰网财经",
-       "title": "两市融资余额较上日增加73.42亿元",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWUNzTmZnaEtPU1dRdWl5RHhFVkNocXlWaWtyc1V2VENvSEZ2SmpKa1I1Z051SFhLaEVlZDJqejZBbnA5Q1VfVlhVclhfeUNa?oc=5"
-      },
-      {
-       "outlet": "金融界",
-       "title": "融资余额21953.82亿元，较上一交易日增加73.60亿元",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14cUViUGxlVG9xeFdnd0psanR1Sl8zX1RuUktPajk0bjJDQ293SHJxRTZNbnNYOGxxaHBSVGl5MlVIbzJFUEFhaEdHTUo1N2IyMTNwX05ERy0tOTJtbm5oWFBXbnFIajZsVUROc24tQjBnZldz?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic禁止用户利用Claude开发密码破解方法，微软副总裁呼吁对AI安全立法",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9feEUzMVN4THZYV2N3MFlYSl9tYWlabWpqc1VXd2EyV0U4d20zUE95RmlaV01URWFmdHNMeW4zeHB3VDUyNW1JV1p3azBfWVlKeTNhS2Ffd0JKLTd4eEVXYw?oc=5",
-     "published": "2026-12-09T02:34:48+00:00",
-     "outlet": "ThePaper.cn",
-     "coverage": 4,
-     "related": [
-      {
-       "outlet": "新浪财经",
-       "title": "Anthropic下“密码禁令”！网络安全板块大涨",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlT3VydmNUREI3c2lQVkdhZXktWXJOVVpKRHJ2T1VjbGptcXVnNU83eUlETXZMeDZhU3d1TjhUc0RBUERwMVdyci0yY1ljNjBkd29QZ3lYYWhvZl94ems5U3ZSY2Q3YzhTYWhPRzZn?oc=5"
-      },
-      {
-       "outlet": "凤凰网财经",
-       "title": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lWENGclFVUVhWb1FfNTBKc2NsOHA3M3VFQUtFUVM0Q1JxYmZJcU10UWs2eU9GakJWcWQ3SmFDMVg4UmJqOWl4YmRGdVFGSm5E?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6726元，较周一夜盘收盘跌64点。成交量677.03亿美元。",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2NhWnl0aFp3VUsxUlNYcmhfWHNxWE5NeGJQUm5IZWM0UlhVZjZwS19sY2stRDI3S2lHZW1KWWxsQzhEN2tHRmRDREJYcnlibjhhV3hGLURuRUNaSUdWN2NMd0dyWEdWT2Q5RWVmd3oyczBZMjE0azFaU0l5dHBZQkthbTFCLXN3?oc=5",
-     "published": "2026-12-08T19:08:06+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHZsZV9nSkJGdWlkck5oNlVWaXBJQzFpdWhjTFo5VGl6dFR3ZTdVWmFPcnI5S2xFYnNoNDN3OHlQZXExSGZOcl9GUlRuRG9NNExkaWk3WTVxTnpSSThwbkZGZFBXWmNjaXA1THRhcHFCNFFrZkRPR1AyM0J0d0RIUTVnTFpQR0ZKbzhBVg?oc=5",
+     "published": "2026-12-10T05:52:47+00:00",
      "outlet": "Sohu",
      "coverage": 5,
      "related": [
       {
-       "outlet": "中国青年网",
-       "title": "12月8日人民币对美元中间价报6.7062 上调11个基点",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raUZjdF9KX2RVLXdVLVRTYjFEdjN6dVQtbmxTOVhRTk5HdElGNmltOUdpYjNRMkVtaWJEQ0N0YmpfUDNOcFU1enN0clhPY3E1SlczV2p5aWdyTlZvNDc4MElfbmtmUEk?oc=5"
-      },
-      {
-       "outlet": "中华网财经",
-       "title": "人民币中间价报6.7073，三大人民币汇率报价全线贬值！",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTalJfOUxFeVN6VG4xT2VsdzRmLU1hdGpHemtBTkdwNW9oVHJ4UGlPTThCcFk1UVduSVdaSTAzWEhFNHR0bWdheDhka1BjTHpudUtXak1SbE5SbmhMX1doOXFqV1RLLXlrdWRwOUZDS1lCUFU?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "中信建投证券胡玉玮：资本市场内生稳定性有望进一步增强",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yZ0NnQlZqWllwRkFMamp4dlRadGI3a19LUTgxMUhlM1lSRGl4NjRKZUx0TVZNZGg2RlRMYVRmTU5DZ2otVmdtSEdqTEFoV0hSUElnVmItdnpTSzNTMXRidFhQRHNtTnU4Y2FrMy0waw?oc=5",
-     "published": "2026-12-09T03:11:40+00:00",
-     "outlet": "央广财经",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "观察者网",
-       "title": "中国经济只差这一把火",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbzJTdzNPay1VYzNDZXpCTmlyakp6d2JfVmhsNWhlODAxWEdDRXp6VmVsSmk0U3V1Y09VQmx1aGV4bVdPcFU4UTFVU3doT3RyZjNmZVRZbDRGdGtVcGc2N3JzNVg?oc=5"
-      },
-      {
-       "outlet": "China Daily",
-       "title": "聚焦加力“四稳”丨双战略协同加力“稳就业”",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGYtc05kQVM1TU5VdG91TVRhT2tPWC1WQVk2TXEzS3BiXy1KenBSRmlhUEJGV3N4YXR3TWJuRzdQMUI4T2JjRXlOdG14NTR1aHhkdUEyckxWZTNNamF2anV3THZIcm1HMElacnZ6bzdMbjMzMlM2b1JsZUdjQVNNeS13?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "期货夜盘收盘：乙二醇跌2.44%，棕榈油跌1.71%，菜油跌1.63%，22涨27跌",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TeGw5SFJaTXBkZmQ0SHNTZ1A2S0dYc09XWWpxNHRSY3FydVN6WjY3YTRWMGxVdURwUGo5OVpkYlVsUHV5dnJURWMzUGtMNGFHV2dqWEx0WkZlOFZoQ2o3U0hnaVhMUkVja2N3LUs2aDd4ek84?oc=5",
-     "published": "2026-12-09T00:08:24+00:00",
-     "outlet": "金融界",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "Sohu",
-       "title": "【早盘直通车】行情回顾及操作建议2026/12/9",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQckVJZXNpMmNLZ01RbS0wcDlxQWJCUVhiUHNpLTM3MWJlYW9nY3RoYnNfOFp4NTNmRXdaNDR4a3hqN1RWOEY5dDNaR1g3cVpLQnlwUXJhaFk2aUtVNXZyc3pnMnFTaHdIc1FkZmZ3ZWxTc2tZUXZFVU9ZeFhHdkl6R29ndTRGRTVDem15Yg?oc=5"
+       "outlet": "新浪网",
+       "title": "8天6板电科网安：抗量子密码相关技术投入、业务市场拓展进度、后续订单规模及盈利贡献均存在不确定性",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OZ1JsNGQ5MDh5bmU4THRZMWNYNjRGU0k5bDM3a001V1o1Qm92VWRMa0tUMlUwT28yQUVZbDdtUWZnTGNkanplNTc5cw?oc=5"
       },
       {
        "outlet": "同花顺财经",
-       "title": "期货午评：非农爆冷引爆贵金属！铂暴涨近5% 钯大涨超3%",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjSTZjZ1lMN3pQSF9CRXVfQ09ROW93MGN4WVdGLTJtTnZDSUxhMy1QekNHRUN0MmlrdHVUbkdMZGFTWnZMOGMxeHExVGlOQTBIc2NQd0YycExLSnRBa3c?oc=5"
+       "title": "神州信息 没有一张量子订单的四连板 142亿市值靠什么兑现",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tWE5MWG1LNDlSOHlYU2F0MWNCQ25TQTdnSENwQVlfZmpZTTBlTGFkeVkySG1zMUtLVlNGRDd5cVlIOXBLSE5rQWpDUlZBSG5vS1o0WENkZGlEUnRVS3M5QQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "加息落定，纳指翻红！存储强势爆发，美光科技涨超11%；七巨头内部分化，英伟达独涨，特斯拉大跌",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RNU8ycWg0MXZtdzQyYzZZRTFGT2hZZ0Y2WklFclVQUjZQRUdPUFA1dW9tdVNIQmNfUmpYZWp2SllvM1pxbXliZ1ZhUU1hSV9JbUw0YTNCVUdQNHlrTEVtQ3lFVi14dw?oc=5",
+     "published": "2026-12-10T03:17:30+00:00",
+     "outlet": "东方财富网",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "财联社",
+       "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LWFNZb3RLOVBJSFRHelQ1c2pYdjJMQnBGQXRiaTlYMXo0WEFscHVYbF9kS0VQSXppYXNLOUp4OU9BR0g3NDc1LQ?oc=5"
+      },
+      {
+       "outlet": "ThePaper.cn",
+       "title": "纽约股市三大股指9日涨跌不一",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xYVFzdGk1R3NuSVNNQ3VWZktCTU9BRGJPTk9kTFBWU2pwTHU5a2NCaExFSnVnYkdzakVSZGxPNVRPQ3hMemQta1ZRMEZwTW8zNWo3UjVTR1BnbHhwQ0g2Wg?oc=5"
       }
      ]
     }
@@ -498,17 +497,17 @@
    "source": "Google News",
    "items": [
     {
-     "title": "兼掌上海首日 张国清瞻仰中共一大会址",
+     "title": "换届风暴？中共政治局会议释放了什么信号",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Sk01TzVocDJyVnh0WjE4YUtmTWp0MTlZY3M1MXZocnRsclNUb2FIYXVEQkU0TjBFczNCelRjSmVvVjZ5RXFGcDVnREpvNDIxaUtuQnlrTmFrZXQ5VTI0YzZVZjdxYTh0YjJN?oc=5",
-     "published": "2026-12-09T01:44:11+00:00",
-     "outlet": "联合早报",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZHdMcU9oaVNQN0FFM2E5aTdkXzJ6MUZGUXJUOXdXNGU0MFg2MlRfS2dyX3J5U2dkUG1nN1pGQ2oxRkFkYVhNdXc2dlU3WnF4RWFlZUlNSUdERGNPVzQySVprQU1Tc0h2Vmp3blhid0U0WXAwX25NNW1wQkFEemZRUXhYM2wwazBWcWJFcktfX3JyblNKTlNDV0Zvci1KbG1yLU8xcUptMlg0ZTZhLTJsMzk2SmtiSHhoT3pDUGJQbVdQSkY2a19laEFoc3hpbkVYMXRXX3JRcEJpaFdIOFVRb19QVXNSMVd6WnBTSVFxWFA3elhZZkh6Uk9RN0RhWm85VDNVTjZFd00zRXoxSXJrY2paaW9yRmdJdjUxRXZGdHgzVFV4c2d6RzBLOTFIQkI4c05yU1o4WVE?oc=5",
+     "published": "2026-12-09T23:14:00+00:00",
+     "outlet": "RFI",
      "coverage": 5,
      "related": [
       {
-       "outlet": "凤凰网",
-       "title": "张国清主持市委常委会会议研究部署全面从严治党、做好岁末年初工作等，会前瞻仰了中共一大会址",
-       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nLUVBYzlXVjNEYlhncnRWWWdJeTZoZVdZdmpWVkM5TnctQWdNdm1tWnRqeXFFQkxIUHA4dzB1VWtSNDFxR0hwbGpiQ2E?oc=5"
+       "outlet": "BBC",
+       "title": "陈吉宁落马后，为何派副总理张国清赴上海“救火”？",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRUNCQ0c4ak9Ud2VDMk5BcV9ybVcyT3V2TnB0cHVjeWtVQ09uTDRoZ05sX0w1RFRsRnQyNWFaM3RCMHliTl9oMU5YWkFsSGhuOUQtb0xWN2FnTHhucTN1c0VJSy15U0E?oc=5"
       },
       {
        "outlet": "美国之音",
@@ -518,122 +517,120 @@
      ]
     },
     {
-     "title": "中共中央召开党外人士座谈会",
+     "title": "从两张报表到两张名片",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUHc4MDlJMzM2LThOVXFFWk44R1I4bTdKQnlOTG9WdnhlR1dDVC11MDJJUmVaMTF5aEU5VGt0SWlIM2RsS2xOeGlJNFpSc2c2ZDJ2TGV1T2lwWTExeS1RdE5UTnFXcDJoUjZvaEVOTkdicENTUHNNbUtxWE4zdDA?oc=5",
-     "published": "2026-12-07T22:12:01+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEdweHZlRWlWS0toV1V2aEl4dlkxa0hGZWQ5bG1BdWJLajEwaXk0bHpxSkZkWmFObUh0ZkpNdTVWbG84UW0tVWpCMlF4V0VXNmtGQmRYWTdXaFV3Ti1MM2RfV2tTdDVyV2U5N3ZUUEQwbzR6ZXp1aGVWUlpiTS1WWQ?oc=5",
+     "published": "2026-12-09T22:08:02+00:00",
      "outlet": "人民日报",
      "coverage": 5,
      "related": [
       {
-       "outlet": "观察者网",
-       "title": "中国经济只差这一把火",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbzJTdzNPay1VYzNDZXpCTmlyakp6d2JfVmhsNWhlODAxWEdDRXp6VmVsSmk0U3V1Y09VQmx1aGV4bVdPcFU4UTFVU3doT3RyZjNmZVRZbDRGdGtVcGc2N3JzNVg?oc=5"
+       "outlet": "北京市人民政府门户网站",
+       "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1NE84NmlEMzRtcTg4TThmYWlVcVlhZmYyZ1Y1RVZodVA5TmN1TEQ4TGxjWHR0b0FCdGRUSHluUzB6VTJFdWxkalRrWDhWeVdOVV96LUs1a0pHd3NyOTVRYnp1LU51b3pBVWZuWEpNVEltWk5RU0E?oc=5"
       },
       {
-       "outlet": "China Daily",
-       "title": "聚焦加力“四稳”丨双战略协同加力“稳就业”",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGYtc05kQVM1TU5VdG91TVRhT2tPWC1WQVk2TXEzS3BiXy1KenBSRmlhUEJGV3N4YXR3TWJuRzdQMUI4T2JjRXlOdG14NTR1aHhkdUEyckxWZTNNamF2anV3THZIcm1HMElacnZ6bzdMbjMzMlM2b1JsZUdjQVNNeS13?oc=5"
+       "outlet": "央视网",
+       "title": "一见·开局之年，经济稳健前行的方法论",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hcU9UNmNQSFNLdUdVd3JNY3UwM1VsTmpvRWdWSVl1d3ZVQy1QalpSeU9KWXJjLVFpYklvaDBRdEluZzlleHBRZ2lhZHduZ3VnZzlFd3doT0x1d0dvU1dIa1R5N3BhYkxaSWJxOXJsQkNmZGYtQVF6TA?oc=5"
       }
      ]
     },
     {
-     "title": "英伟达丑闻壮大了华府对华鹰派 后果或才刚显现",
+     "title": "黄仁勋将赴众议院情报委员会闭门作证，英伟达披露其年薪降至1美元",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kaXNmX0twVXRrTm5NOXB0MWtaMFd2TkJ3V3E4RkFVNDVNWGJFOERCTy1ocmNvY0VhT3ROZXRpM1luaGRieXhPUkhBMWFCTW9WTU5hU0RoM3dfc0ZSMXFfbnE0M2dPeEhk?oc=5",
-     "published": "2026-12-07T15:59:09+00:00",
-     "outlet": "文学城",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUdiQmNFX05qQTFieUtheEJCTkU5YUxoSjVqdUl1UVhXZ3lXd25MUnBJdnpVZ3dLdDZ2ZHBQdUd0dTQ5NXk5ckkwc1RsdExRUzNhcGdKcC1ZR1VWV0w5aUR1UWM0MWY0bklfM2FNU0RUaFJrTW4xM2Z2YVVIcF80dEtUTjZ0YmhWRXlXT1hrTEw4WmM5dEpoT193TWM5SENxdklCY3BubmJHM0pQ0gGvAUFVX3lxTE1tUXE3Y1A5ZGdFX3JPMzBSSi1XSTV6RzNKXzMwTFdUUWcybExzTmZFbWVaZ2c0d1pZT2R0MXRsMngtTlhZcDlpSUxxMjBvLVAyTXRLd01yYkM2d3N2TkdzUmxNNDE3MW5fVkQ4cGNPTDd0WU1ZVHBFelFiNjBSNExfQVZKQy1rLV9ad2cybW82ZndRc0NELUFqUjVNdGd6RTUzNGJTYlpTdVZyNzR3TUE?oc=5",
+     "published": "2026-12-09T23:35:14+00:00",
+     "outlet": "美国之音",
      "coverage": 5,
      "related": [
       {
-       "outlet": "BBC",
-       "title": "黄仁勋遭参议院严厉质询美国科技巨头的考验或才刚开始",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QcXpLdXg5MGh4dnZ5TVVHbjlCYzlpWS10N0NKSVFqazV5SHhQWW4zdXNJM2pnTHJ2YVJwQ1RXUjFHTFBQZHpoUlEzNGphVEJSeEp5UjJOMzBhQll6S2NKTHhGWG9NVW8?oc=5"
+       "outlet": "驱动之家",
+       "title": "放弃12.6亿元股票 年薪降到1美元又如何！黄仁勋身家还有1112亿美元",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tRnZHS3k0dFVTZzFvYzUxZXF0WUg3c1dCVTVfbVhBOWhUWkFrdENjbVdEakpmTGN5aDVuTFFhdlJuTm84YmpOd2J1MkNkRzFfSUhZTWtRd0k?oc=5"
       },
       {
-       "outlet": "中国日报网",
-       "title": "外交部：对美方的出口管制措施 中方立场是一贯的",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WQnFHUWJNanlwSXVfcHdPdUtpei1tNm5qZ3FETnlTc1FSM18wdTQ0dUtoNUNzc0plWXFST2t2OHJDRDBQdmxNbFY1NzI1UTVyZmM5NHpSN3U2YmY1Nzhya1RwSFdZWWh1a0VvSWsyNHFxNTNOSVRSRzN3ZFk?oc=5"
+       "outlet": "新浪财经_金融信息服务商",
+       "title": "投资者索赔，英伟达面临8起新诉讼",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40X3F0OVBQNW9kZlI2VzU1UzFocGVxdHkweUZMME9Vd0t4VjhQbHIwY2ppLVVHd1J5djUzSkl1U0tuSGZqN0lCTnM0NzJZdFRmMEFSNTFia0o2WWxHLUpqUlNRUHRpcVcxb002cDUtMS1KNlFyQmtpc3NTT1dYWms?oc=5"
       }
      ]
     },
     {
-     "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
-     "summary": "12月9日，国务院台办举行例行新闻发布会。有记者问，据报道，民进党籍民意代表沈伯洋被曝在岛内各种LINE群组大规模安插卧底，监控搜集民众的言论和隐私，并用机器人自动审查，凡涉及不利民进党当局的资讯，则认定为“假信息”交由美国索罗斯基金会赞助…",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02cm92dWxfX3BTdHZIajZnTU4yTlJsdldHUlh2VTlHT0dnNXZ4MDlYcjRQbzNhNGlvUGotTFBsVU1lQjlFaG9nT1FndDEzX0RGbWh4NEhJZVBjWFotVmNHNU9FV0tqZw?oc=5",
-     "published": "2026-12-09T02:32:00+00:00",
-     "outlet": "观察者网",
+     "title": "潘永强：中共从严治党对东南亚的启示",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GUVBwX3l1YWxHYUV2eElDVEVqNzBqM2ZRaHRNQ2pkYnZ1YnF1clZ0aDZNcHBvaTE4NjZvZTg5Y0FETWFwVDVSVXZnMHpKMk9odVNMMDM4RWJzUUEzMGxtOVZMRUNod0pPci1j?oc=5",
+     "published": "2026-12-09T00:10:00+00:00",
+     "outlet": "早晨报",
      "coverage": 1,
-     "related": [],
-     "direct": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml"
+     "related": []
     },
     {
-     "title": "分析：從陳吉寧案看懂共產體制的權力邏輯",
+     "title": "习近平称赞网游网剧“走出去” 倡文艺勿沦金钱流量奴隶",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQ2dUUUkxUm1ZenhaOVp0cmxmRzk1NG1DNE94S1pObkhLSU9BS0tVdk9VeEYtNDFyV3dVd05JaDJLR3ZfVWZjSTlMVUc5YzNrMmZNaWpDOFlQUU0xMTVVM9IBZkFVX3lxTFBwQ3hFQ1k1ZkVTVUpLa2tWdjgtWmE1bFNjTE1mUGdEQ3U5M2EwUlBFUkFWSV9leV9KWG55aFBwX2J3eEpuT3YteG9TZE5iS1BUOFQyUlBjQlRhRDNtWHZPTEphYzRYZw?oc=5",
-     "published": "2026-12-09T02:58:00+00:00",
-     "outlet": "大紀元",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NcDNaRVR0WDJIbDRNT0pITlgtRXRKWk5qdTFaVjVzSjk1TTJMR1BGRjY3elhfbW1tMF9qYThRaFBrQVlsRUlsVDFGRHV2dEpxQ0stRUNTTVJCRUFMdEY5dEZ5azMxMXZYN0VR?oc=5",
+     "published": "2026-12-09T00:31:53+00:00",
+     "outlet": "联合早报",
      "coverage": 5,
      "related": [
       {
-       "outlet": "RFI",
-       "title": "陈吉宁落马后上海两人工智能公司暂停赴港上市计划",
-       "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPa0xBbDVfQWJYUHc0enJFcl95ZmYtNDJsYzBjbnpMOURmVk5KODIybGdfRmEzeXNfVGJrX0trMDlrc0t3dExnOHBmbVZ4Tl9tNG9MTlhsNXJuXzhqZmZtMDhHSVhpZ0RLdkUxbUJObjF2UHptVV9vNWFPVXZ1bnVvQWFBZ2dGWmpzUkkxRjVIZ1hkRC1qbjhYMGpUWkRFUE5xR0RIcF95anh2RHhnSFl2b1puNUIwbG9vS2dNWEphSXVVUTNqdDlGUHNRZVFYT2JGb1drTXZ6TmM5b0hhdkJtX09PVlVHeFY2ekpySklDWGEydXhYYWtNenJrN01wdHBzTWxIa1c3S3ZtNURHNTQxc2RNOUgtS053bzFBV0JpTUNwbjJUUWZsZGJxbWdUZGlsd09MdEpoWktSM3YzaHh5bWhBWnhNRUNUUWFmQnJlZ1JTbm5iY0tDd05TS1NvQkJQQVdhNzhKM2h5S01qV3lYVDBzdw?oc=5"
+       "outlet": "凤凰网",
+       "title": "时政微观察丨文艺事业繁荣发展，总书记提出殷切希望",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YS3dNNWxKUXhabTQ4Mi1RWDl2UXJpMEVBNmNrNjZIbERNQXMzQWNNUVpNMEtxc0plcmVNM1Brc3JlbVAtRGJvUGpRSDc?oc=5"
       },
       {
-       "outlet": "e南洋",
-       "title": "家人涉AI项目贪腐 陈吉宁落马重创技术官僚",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUVlUMWhGUHNMWU5IUm05TUVZa2VYRmNDWmRKNThjR0czU3VxT0h4dWdYTVdlVkt2c0twaWFybzlLa2VKRVFQaEhxX0piSnVvejc0STlNWmNwbTlocWdEdzZsV3lKQnluZzQ0?oc=5"
+       "outlet": "光明网",
+       "title": "此行间·面对人工智能技术带来的新课题，总书记对文艺创作提出这些希望",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yOGF1aDl2b0hvTFdpV0RTNkEzRXVRRDZWSGx2aEJZSVZPcFQ4MUVLZnlaY1A5TGFyRGcxVEtNdG1sSXlfMGFSZ0d4SDBoYWVvZ3Zxd09vZHI0ZG1jZVdhc0lRV1BPZw?oc=5"
       }
      ]
     },
     {
-     "title": "白宫通讯主任张振熙宣布将离职，被称为特朗普的“相扑手”",
-     "summary": "据美国有线电视新闻网(CNN)报道，当地时间8日，美国白宫通讯主任史蒂文·张(Steven Cheung)在社交媒体上发文称，将于2027年初离开白宫，转往私营部门发展。",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QX2RVMDByWWY4OVY2SVcyMlNOdm1PNmI2ZU92eEpXN2hqazFQSHdkRXhuTHZ3OFpmak1vb3ZIR24tdXozaWN6VXNTeUE?oc=5",
-     "published": "2026-12-08T23:17:55+00:00",
+     "title": "台湾首禁上海台办主任赴台参加双城论坛",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vWmx6VGxfeEFpMzVoNGxtTnJOS3ZyOGRENWU3aXlmczlKOTdzLXE2VWlGRmpLZUc5YUR0YXBXc3JHMmhTV19ZWjVZeDJ1QjJPWVNDUFl2ZHJaLXpCaWNBcjE5azE1T1pPci1R?oc=5",
+     "published": "2026-12-09T13:42:05+00:00",
+     "outlet": "联合早报",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "DW.com",
+       "title": "台北—上海双城论坛：上海台办正副主任首次均被拒赴台",
+       "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPMXlLaWJsZ0I0bVpJa0c3LS02UXA1RzNxMGd3MFhGeHV6bzM2cWxhLU93V2s2RjdPYWhCb19HenFkb2NvdTlwQ2laUWZaMG0yalJhbkFwTXBoSXpma2Y5SlZHckxjODM0TWZHckF0cjY1a0JVTFlra0ZSdXNxV29JYnNwSXh3Z2RUWTE3QXVWVWUxZHd0TkFNWnNGcW9paFhoZEhYOXl4Z2wtZzB5Q3F2aUtxVExBQXMtaFUyZHprSURWYnBuLUxfMkJkb1AzcEw2czlfeDJQZnNleVFyUkxFbWhLcmhXUGwzZkVuWkFaUEJPUmxyc08tblFaODhjMkxfR1BJVm54Vy1NLWRRLXVYeERsUTA2QTV3bXhhSVpubEctYVZwRmxfNUllN01STmhyUFh0MUZRc1ZiRWhPVTh0b1plRzBWZFdiRk5yZHlrdWE3dWpMaUlKckRrS0dHcklOa3M3bkdUVHFubVpPWEk2a1Nub1VaQdIB9gJBVV95cUxPazRoX2N1YUZUZXZoSTNBZEdhTElESVRnZWdoZHpoVG01TDE3TDZuaHo1WXNUNkUxVUk5b3F1THUwTXZKZGtnbjVjUDkwcDgyYVF6T0VRVWFjR3FXZExqcTc2UkgwNEFTM083MkFFSEhXMS1aZ2tpQmtRRk1MYnByN0Fjc1lvbzU2ZGRzeFJjYTRTYnB0dVV6dHBCMGM4UlFEWHN5cVMtalZlaDRoRUNNbHc0a1NuXzg0bGt2TGNPcVA1eXlPdEJqb2JENVN2RDZ0VWhYNC1aVHI5cFk5eWtva2tLSmtBaTg3cWdSVVdqb21pTW1pQWxjS1l2eG9UTTBNWGdoVFlrZUZILVZKVVU0X1R1eHd5MFhmWFhBSHRFVjZHM2xVeTM0VVlhVjlrZ1J5RENNSnJPRUt0akRNMHpSUTNQanQ2N0I3aE8ybTZMczAzRmlGRlprLW5LUnQ5ZWRNdXJTc0tpb3ljLS1Ndy0ycTFMRkxwUQ?oc=5"
+      },
+      {
+       "outlet": "ThePaper.cn",
+       "title": "国台办：两岸城市交流没有“双向受限”问题，只有民进党当局“单向卡关”问题",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tempRaXd6TkJ6Wmk2SWx6Sy1tc25rMVFnbEwzbFRmZnVud0dXZHRzck4tT3Z1bzY3SlNpak8tbDdVWVE1X0w1dDJVRTR6Tnd2NTI0RF81NG9iZVd5aWE2dQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "佩洛西劝告杰弗里斯：别急着弹劾特朗普 首要任务是降物价",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpd0thNTdmWHNUTWxabWxSZnJza1dnQVZOeVpxNTdUSFB3UzhYYXJCam53enFpaTU3YnNaR29JU21vczBpY290Q3pScHlPN3hpSXc?oc=5",
+     "published": "2026-12-10T04:00:55+00:00",
      "outlet": "凤凰网",
      "coverage": 4,
      "related": [
       {
-       "outlet": "新浪新闻_手机新浪网",
-       "title": "白宫通讯主任张振熙宣布将离职：与特朗普相伴近10年，父母来自香港 万斯回应：这个行业，没有比他更出色的沟通专家，我多次依赖他的建议",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3AzR0J6VExEdHg5X3U1ZWFYRjVEVVRLcnd5NXZxVk93bnB3QUtqbzdOVXZPX0ZzWTBEb3VjSWNNM0FQc1dzRkZ2aEVoMHE1LU9OTlRTV2RhWXlTVk5fbThac1pQYVh3Qk5ZbUxhb21MWHgwVVlhYWFCWGwtNjFnaXZYNA?oc=5"
+       "outlet": "中华网",
+       "title": "佩洛西劝继任者别急着弹劾特朗普 不应一上来就走这条路",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3VmhqZFZWcks2LXhkbEM1Mm9wbzlFbnBIVE5kR1lWWjFkOEhJcjVWN2dRV1R0ZklaU2NFVzRIcEhmMGZ2NVFydmhsVms3V0E2N1pyZTB2d1NzcGE2Wk94aXFnc20xWE1uWUZGd2pNZXA?oc=5"
       },
       {
-       "outlet": "ThePaper.cn",
-       "title": "以言语好斗著称的白宫通讯主任史蒂文·张明年初离职，已与特朗普共事十年",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aOEk5bVVLTDZ0NGZQYmx0Tm5WNkkwLVNlbFFlMUZfalJxeFYtZndfNkVvcFRWQmlWTU1fSGVnbjBzMXlmek50S3Q0WC1ZVElSYVRQYnlTLWtHY0ZrVWc?oc=5"
-      }
-     ],
-     "direct": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml"
-    },
-    {
-     "title": "路透：李强拟明年1月访英 料成2015年以来访英级别最高的中国领导人",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOaE5GUVEzc1hEd3lESUR5UmNja0g5djBuSXZqSkJ4cHBIdk5kenZjNDRIelhlaWJEaUVkV2NzQkkxU19EZGRxR05pUW9OZEM4NVZtaVBHNzNNWTRyQ3lvWEluWHlyYTlsOFd1ZUE4RVVsZGFGdkRITnJqcnFjUmc3MkhZWnllSmdEMGNRMkozRjVTaHc3TnBTMGs2RTItel84NWs3UGpBZlNFeWFxZkEya3preTVYaDh4U0h6OXhud3dzQ1FWdnlBVnhqM1JIUEM3SGdSY3FPSTBoUWJVTWpQZm0zMEVvZ0czNDJpVTlpQWhodm9obU41eldteWM0bDhGMU9TM1FFdVBHNTJVMTFXSHJabDFZTHVzUzJHOHlDWVZrTTd0LWFwZERmRmxCRlB6N1lRWXYxYlloYWRHc1FFeFpMNGNOdlBLSFFkcUlwVkwtM1gwN2RJUTVkVzktWXJJY0ZrVVI3ampwcnV1TzNHWWdKNVNJRDFkTldhTE1tTXlicHh3ZjFLY0s2R2REVE9zNTM0N0RiMWUtQUxNcFhVUURjRE5pS2g5enVJUw?oc=5",
-     "published": "2026-12-08T21:48:11+00:00",
-     "outlet": "RFI",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "香港電台",
-       "title": "李强据报下月访问英国",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1ViRFJHMVlzWXM2Y0xnSEJKQUJVMHdzNE5veXdUMUVWM1dqWUxTQmZrd2FFay1zeHllcXl1X1IyLTBQZGV2Q2d5TXNRWWhLZWhGMDdtU1prS1lYOVYtOXZMbGlJSDRjS3BxYTc5WE85ZTg0ZjNBd2dHUEliMU43Y29vOHZzcDhKZHFjQnpDZmxDX0JYMG1tTmpSZW8wMkxyTC00?oc=5"
-      },
-      {
-       "outlet": "chinafocus.news",
-       "title": "【今日质疑】李强拟访英国：伦敦写进五年合作框架的，不能只有交流项目",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTBTcEtITEFuRnU2aVpaUVM3V1d3QVNhMk5pN01UZnBrMmtaZzAxbms5RWJPazFBVVVNSTlGWWI3el95cnVLTF9IS3NQb3EtQWFKRkhjTUgtNUh2bzB6MDVURWlIY0lRRVdTTFZZTkpKX0F6ZWYwZXlkV1FRSF9BdUloQWgzaTBZZG1faGhnUlF5cUhKMm9YQ2JGc0J1ZjU4M2ZvWDA4bkZFbDBKZEdGSG1vSGZPdw?oc=5"
+       "outlet": "金融界",
+       "title": "近40年政治生涯落幕！86岁佩洛西发表国会告别演说，曾两度弹劾特朗普",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JdkotOGwycHhwOWRJMkRHMGY5MFk3dDJrdzVvZmNVSXh6S1Y0MFBhVGlOS3c4YUpFQnVYSTNYWnY0UDJKcmpydmk1dHFiWVF5a2pqanp6djBaQnczd3FiNWlUcnRUR3VxRW8zYWRMNzVQZw?oc=5"
       }
      ]
     },
     {
-     "title": "习近平会见波兰总理图斯克",
+     "title": "胡启立58岁正国级 曾被视为接班人选95岁的晚年如何",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZUHNENUtOaHB6OHEtU3ZmbVJTY0UtSy1hcTdXUlhXMjRQN2VmYmRHblpTLU41SFBQbHdjMGJCOFZLSENyWEk1bGE2Tm11NzZQVm9GMk1ZY3BDTnlyanRXa21wa2ZiM2Z1ZXNv?oc=5",
-     "published": "2026-12-08T10:45:00+00:00",
-     "outlet": "中华人民共和国外交部",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IQUJUMUJkSlRsUnBJQ1Jlc3c0N3NSR3BHdU9US3lYSXRRekdGa1lLRTVtVmZubWx1S2wyeHF4enB0MjI0ZFlYbUUyck53YTZlbi1LVjFwYUFWZ3pCT3M5MDVKNGs3eXA5?oc=5",
+     "published": "2026-12-10T04:53:41+00:00",
+     "outlet": "文学城",
      "coverage": 1,
      "related": []
     }
@@ -647,152 +644,163 @@
    "source": "Google News",
    "items": [
     {
-     "title": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
+     "title": "서울 아파트값 낙폭 5배로 커졌다…버티던 분당·과천마저 하락",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
-     "published": "2026-12-09T00:45:12+00:00",
-     "outlet": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UWWdvWUl6N2drcjFCeGNLc3EyTE5VUWlCVGxhRmRtS29YSV9PRm0xaWk4aURvZkRzMTIyQmg2NTJrSmxqV2NxS2FfdlB3MEpQUlhzaVlyLXVrOXZGNEVzUGNzMjQyYlRjUnlV?oc=5",
+     "published": "2026-12-10T07:53:06+00:00",
+     "outlet": "주간조선",
      "coverage": 5,
      "related": [
       {
-       "outlet": "머니투데이",
-       "title": "삼성전자 '19조' 빅딜에 車 부품주가 불기둥?…증권가 \"묻지마 투자 안돼\"",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rVk9tYklQTDNTcUcwYm9tMmJ3cnppeUJCUWVjUjQ2VVJxZFhiRTZQTDlFSk9POG9keTNhVWtEdDlNaDl3RmxhdVNwWUNvX25ndVZPWG9kaUx5bHVqX2JWSHNDdGkyMlhY0gFuQVVfeXFMTWRnWmgzWF9waXl3cHdJdlptQktIWTh5WW53NmtxR3ZsdmNReWt2T1lMMDllNWIzcXdoSUNoUHowY0dKNGlsT3hhblRDNUJaX1QtZlpiU29EdzI5RmtqNk1td3NMSXNySVRkeUdzZkE?oc=5"
+       "outlet": "한국경제",
+       "title": "서울 집값 꺾였다는데…'전셋값은 한두 푼이냐' 쏟아진 한숨",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQRC01YWxCaExTN1gtdU5GcnhFVkNmVGNQUWphRFRtbVl1VndWdlhZb1NXVFpXai1LV0VYTjF6UEJpcko0dUcySWtQRXdMWUEyQ2hTa1R0LUJWZw?oc=5"
       },
       {
-       "outlet": "에너지경제신문",
-       "title": "삼성전자, 美 데이터센터 냉각 강자 ‘모덱서스’ 19조에 품는다",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fc0V4WlJEeTMtc0NqdnlXZHE5REctMnNhTUVvX205ZGlPbUNraVotS0FRVFZiTEZaVk9fSFlKM0NFNkpKWTQwZ1JmMEFZUHlJN2h3a3poLUJSWkE?oc=5"
+       "outlet": "네이버페이 머니스토리",
+       "title": "이제 집 살 타이밍 시작? 2주 연속 하락한 서울 아파트값",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOcEYwVDU5YmFId1J4OURTME5icTJPUElVRF9GdlJNRzhKQ0ZpZTVDNFdnd3psV1VhNFpDY1RaeHdnR2pwbHB5MWl5Z0pJaF8zVGxhRm9RTTg?oc=5"
       }
      ]
     },
     {
-     "title": "과기정통부, 핵심 산업 양자내성암호 전환 지원…\"정부-민간 원팀 협력\"",
+     "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoYlY5eXB0X01vMHh5QXkxdmVjUWozWTQwLTgwZkZWd1JkdFJVTzlsYWxRaVJEdUhwa19BRXlkdHpZdHpMSXU3cFdBUDA5N2c4RXBmWFg1dDNvX1JjQUZvTWVFZF9iWUXSAWxBVV95cUxQTG5oaHI1WnJCR3dON215dVZOZnoxT3A1cm4xMG1wbkJIUXFuc1JpMHZ6MDVacmVycW1sVnZuQUt4akoxZF9XUE5WY2pZOVhTMU44YWlLdnhudGJ3UnhsR3pLQ3k0am9oSGw3RjM?oc=5",
-     "published": "2026-12-09T01:00:00+00:00",
-     "outlet": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+     "published": "2026-12-09T19:38:03+00:00",
+     "outlet": "연합뉴스",
      "coverage": 5,
      "related": [
       {
-       "outlet": "YTN 사이언스",
-       "title": "\"한국인 10명 중 7명, '주 1회 이상' 웹툰 본다\"",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2o1M3NqV2pGT2RBMGVZUWlJWS1CSGRKM2dNWUk1eGxkS1FFSUVaWDJhRmFnekhhRWJGdEJXVTFCTk9FcUY4WjhpcVNYTE01RVJuYlg0NE1DTXhHakpWbUtmZXNJNUhubnJtWW1WSlVOQUo3WG1xbnlNVXRHLWFON2RoR1I?oc=5"
+       "outlet": "네이버페이 머니스토리",
+       "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MTkQzbWM3TDg4Y2dEVlBSeVc1LU1Ka0xXNF84RWN6UlU3Z2sxMlZac1BSamVnQkhxRGdZOVh5VVU5Tm9nMkdNT1VkRTMxMVJMUGwxZ1pzSTE?oc=5"
       },
+      {
+       "outlet": "매일경제 마켓",
+       "title": "[표] 외국환율고시표",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKVG5TZk9sUC05anpiTnRYVmh1WFFpNkJRMlF1YmlEN2h4SThDZ3FXY0JfdURtWW01MHVkcU5zampGRDFoMkJfMTVaTm9HUDFzcEE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+     "published": "2026-12-10T06:40:00+00:00",
+     "outlet": "YTN",
+     "coverage": 5,
+     "related": [
       {
        "outlet": "연합뉴스",
-       "title": "PQC 전환 제대로 하려면…KAIT \"시스템별 암호 종류 파악부터\"",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YcThxdEl2Q01DT2plT1V3aGZ0eHM0Ni1ORmRVWmo1clUwSnh5WFg1Z0JNaVB6a1Y4bFpTRVUzVXBFZmxmWGhMNzhMWUVTaFVQQnEtc0pVLWJVNDjSAWBBVV95cUxQczVqTlFIX1F1d2h6Rl9JWFBTeTh2UDlXemZfcjRBaVNZTy1UMjdYYndOSzVFVnVVazVwWDU0YVU5VTlZZ0VCTWhZcHhnQ2UtdXNPZjM4dmtCdGVSZ21wOVQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
-     "published": "2026-12-09T02:58:38+00:00",
-     "outlet": "연합인포맥스",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "MBC 뉴스",
-       "title": "3분기 명목 GDP 지난해보다 29.7% 상승‥47년 만에 최고",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xSFgyb0ZvN3B1UVFCcjVwYkRJcWJGYTJpNWFPZTg2Y2RleGZKQ19fendlQmJ1Q2RXbmRMeU52U0tnaWlNUzVWMHV1QnFQZW84SlV2T3hsYnpGUnlUQkh3Qm5zYzREZUE5czdoSkZTR216S3J10gF0QVVfeXFMTWpydEpsendxQ0JTcTJScGZ4MlhUczduVk0wM1BFS1BLR0RSNlprVml2LXpYdmRLN3NxMUFTd2FhN3VyNkQ4U2hmc1BWR3B5VzRPdXdyMWtjN1dVWS02QWVKRFFmUFQxbE56enBhR3BFcDFPREk?oc=5"
-      },
-      {
-       "outlet": "동아일보",
-       "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가, 47년만에 최고",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04NmZldU5YeXdPeFE3QkNJQXNSYlFwU0xtZmw5YklGa1hZcGExVXFNZ0FBemhEMGFJelAyNkJ5akdyUG5PZkNiSTdqUTU2aktLcGd2THpXN0t2SWM1QkhvVjFTUDhVaUphSUthY0N1Wms1MVpHc3fSAWZBVV95cUxOeHRMNXJpU29ZelVuam1rLWUyWlNhczNXdkotbVB2V29lT3MzWEloby1mV1lTTzVOb3pUcGtGQmhWUzQ4Snp4N0pSWGlobXR6OTR1cUx0NTBxTFhVUXNlMUM1cFdRWmc?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "배경훈 \"6G 기술이 피지컬 AI 시대 주도‥투자 늘려야\"",
-     "summary": "배경훈 부총리 겸 과학기술정보통신부 장관은 피지컬 인공지능(AI) 확산으로 6세대 이동통신(6G) 중요...",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JSmZKWS1ORElPNy1jTGhNR09QeDh0YWU1V2Z1eG5MdmsxVnpsRDNYSmtZOWhTQlJiUFNjaXNRQkJXOHpuMDZDZHBOTWhsb3ZOdjhVd0NhV0NRSmx5SGdwb3RnbS14Nnl4X0FrMjc4WHR1T3Fk0gF0QVVfeXFMTzhiemtDX2xfZVFMaWljUWF2bW1ycXFqR25oY1VXcGR4Y0x3TUMtalk3YzNEMzBhYUhnYkNMR3p2Y0poMnJBZXQ1MlZrQ2gyUGRQeGN3LUhGSjl5dnBlc0tUOEVWa2F6OVYyal91S1lZS0IxV3U?oc=5",
-     "published": "2026-12-09T04:33:52+00:00",
-     "outlet": "MBC 뉴스",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "인천일보",
-       "title": "박찬대, 6G 협력·실증 거점 활용 제안…인천에 AI 커넥티드카 생태 구축 목표",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaERXaTU5RWV4ODc1UGRkYi1hTDVHMGNfSmxUQi10eWdwNXRhaFVjcXJINXpsU3J1aWt1bk9rVWJSRjNCa2U3RVhGT202NmFjSks0MmNTX1hFYXRBdlYxcy1wNkxLZWFsVGF4WERDaU0?oc=5"
+       "title": "코스피, 1.7% 상승해 5,351로 마감…코스닥도 1%대 올라",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WenJKeUlBMjloZDFOMVBPdmExWGF4Nkd2TjlRNVVtRjlsRGM0TG00RTg1M0FkQkF2dzVBeFdibDV5SnZUWmFsNV9UOFZrSEJUZVZ4UU1OLVFBbWPSAWBBVV95cUxPQmhIb09DZlVrU0NneDBaZ0puMlVHcm0zelE4VXFTNFozLWtYNTkxbXlkeXU0Vi1CT0tDc3ZnT0htSGxUbFVqRHRuR0Q1cnVKM1FzX2NXOFc3eEl6bDc5ckE?oc=5"
       },
       {
        "outlet": "제민일보",
-       "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…산업용 로봇부터 6G까지 기술 확장",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQmg4SzJmRjB2X2VPWXIzQXlEOTg4cVZpRWExaFc5N2kwQTdqd3JBakZNNm50anVQSnNQNGhrQ1JWSl9zQTdmRUhQajVsaDYwbnA1MjVhQ3Q1c0V4ZVpfdGNWRHRSUQ?oc=5"
-      }
-     ],
-     "direct": "https://www.yna.co.kr/view/AKR20261209031151017"
-    },
-    {
-     "title": "토스트 알바 '2500만뷰' 뜨자…이름 닮은 이삭엔지니어링 상한가[핫종목]",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEd05CekRBR3RSSkdCUnZqa21ndUkteE9YbVN3YmtYRk5tM3JsV3ExWWs0Y1lYaDhzODVqcURhVWdJd0N6Q09URFFlRVdyeC1la0h4OV95OWN0Y1F5SEw4?oc=5",
-     "published": "2026-12-09T01:28:25+00:00",
-     "outlet": "뉴스1",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "중앙일보",
-       "title": "“500만원 포상, 그거 나예요”…이삭 알바생 또 대박났다, 무슨 일",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veUNFbm43RjlYdENoWlU4RDlNTUZpM2pEYUdyZkpNWjZZQ3R2YXJPQnNiaHdhRE5mY1lkbHMzLUExQ0NKMHdjSHBEN3NRMTRzY21LQUJn?oc=5"
-      },
-      {
-       "outlet": "문화일보",
-       "title": "“점주 덕 99.9%, 일 힘들어도 사람 좋으면” 토스트 아르바이트생에 생긴 일",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzbi1JWDM1anprS1JvX3VtV2tDTjNnTTN3bzBfVnBrNXhaSmpob3AyaHloZU16bTZrcnVaY0V0SzcyR3NkUXoza1pxYTZoQzV3?oc=5"
+       "title": "코스피 5,351선 탈환…삼성전자·SK하이닉스 급등에 반도체주 랠리",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hMVdjaWlvYW8yUkNNUG1hbkQ1MEplcFRVRV9hazFvTHNtdGNOZ25yS2tmZVBhR1JZaG1qaVZHcXo5NnVjeklfY2VnUkhiZDBqV2U1bUxVdkkza1ljNU5FdHZhVWhQZw?oc=5"
       }
      ]
     },
     {
-     "title": "한국 경제, 1대9 사회로 가고 있다",
+     "title": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KNVA1Q0t1RjdpNE1IUExtREhUMW55b0VfUXZhSVBoQklYRXJxQUIxRjkyUkQwN3ViLXZfelRWUGctRlBPRURGYTYyVkJ0bVBfZVZwUjA5SXNqdw?oc=5",
-     "published": "2026-12-09T01:06:25+00:00",
-     "outlet": "네이버페이 머니스토리",
-     "coverage": 1,
-     "related": []
-    },
-    {
-     "title": "[마감시황] \"번스타인 쇼크도 이겼다\"...기타법인 순매수에 코스피 2% 반등",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wNHFRbG5jd195bTIzUHd4MzVoOUtMYzZEVVVINllQUGxKZFV6VmUwZi1heXd0aUt2NkduRWNRM3VJZEdBUVpVb2Mya2l5OGFydWd6dEVmM2VBUQ?oc=5",
-     "published": "2026-12-08T08:05:01+00:00",
-     "outlet": "한국경제",
-     "coverage": 5,
-     "related": [
-      {
-       "outlet": "YTN",
-       "title": "코스피, FOMC 앞두고 관망 심리에 장 초반 약세",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydG45NkZrNGdWLXZ3Smk3cG1pUkx2TTJRcngtYmttWFd1cWZLdmxxSE4zdTJ6cHEyd2FBX05SZk00c0lmOFlVUHZ2cERUSklSV200cHVyamh6UlpyTS1HMndMVkxJSVZveHh6WHNtRQ?oc=5"
-      },
-      {
-       "outlet": "이투데이",
-       "title": "코스피·코스닥 약보합⋯FOMC와 브로드컴 실적 경계감↑",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85dVFjUS1wUm83ZHNuTTdtc0VDd0QwZU83Zm43dWJHZFc5X2c5dGVsZzBxaVhISzRqSmgtaHVCTXVzZl9ocDl5OTNycFN5d3BfYnhRcg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTEMzdjNxT2dmSGV2aWxHcVFkaHR3X3FuLUl6bHRoNWNKLXlVY2JUV1FKMC00NmpVcFJJeFE3cVlRUWxpcWtONmVLVVVkbVVQRU0tS2pUWWFfaW5OQmZjUw?oc=5",
-     "published": "2026-12-09T01:24:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aSm5PRncwd1FSUlJjSDViWllsR0xjYUU5cnFvZEsxbE1yS2FrWFdsWUI2SlY2LVFtTGozcE80bGFnMUpDQktTdlF5Mmc3Qkt1UlZCU3BONVpVQ0tQdGJXVjRpRmg0RTZ3RXZqd01mZnl6Zw?oc=5",
+     "published": "2026-12-10T03:31:00+00:00",
      "outlet": "한겨레",
      "coverage": 5,
      "related": [
       {
-       "outlet": "조선일보",
-       "title": "젠틀한 AI 안경, 성능은 몬스터... \"쓰는 순간 눈앞에 마법 펼쳐친다\"",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2o1ZlRGU3VIb1NJZHM3MGZ0NUtuQVh6RHlsbFFYVlQ2bVpSOFRiYkVmMGs4b0lnUUFDd21vRW5KUG9JcUIzSDdnSXp4VkktblFEbkhlRTc1aHhrRWkxRnBsMk9zWlRRUGZBY3I5MkFPWHNqRUlzbjFhWVdpLVZDa3pxSQ?oc=5"
+       "outlet": "매일경제 마켓",
+       "title": "\"삼전닉스 여윳돈 363조… 배당 늘릴 유인책 필요\"",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRHlTNjhpR01Ta0RXdUJVaHdvbGR4dnZERnZMeG9aTUdyWDFPUEtGblJZMl9RMGpLcFNrcHZDaXp5Q3RrWXlvU2tFeTdrck5vb3c?oc=5"
+      },
+      {
+       "outlet": "연합뉴스",
+       "title": "한은 \"경상수지 흑자 분석에 기업저축 반영 높여야\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOcHJrRmdfX19GblVMVk85X1cxOTRkdTFleUxKdngxLXE1NnVEMTZJRnZVbVV6dmFxMUxVVktDZW93MVFua0JkWjkxQi14UkZtZHBBTUJGYjFQX1nSAWBBVV95cUxOSEJiZFlVWExZOFhYZzJHb1VZSlZremMxanp4UUlmeDJGVktGZ3VFY25fZF96Rk9BTUVXNzZCQVJKdjB1b01pNU9MWWlqSG96VTJsNTc3T2czYzg1bC1wblI?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zalMzMzJIbUVIWkpPaGJMdlJpaWNSWnhSczE5b0xYVDBFXy1vNFBWcjlKLWRJM0ZvRllrZlRhMjZmSzU1YVlUMGMxQWZqUDZyRmM5Wm5iWGduQjJwOElwVkk3cS10ei1KQmtHRE9MYTU?oc=5",
+     "published": "2026-12-10T06:20:17+00:00",
+     "outlet": "연합인포맥스",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "정책브리핑",
+       "title": "ADB, 올해 한국 경제성장률 3.8%·내년 3.2%로 상향 전망",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USWtxclp2TzhKX0ZNT2gtSFZmVTZLbGd2TnB3b0RtTFdURmk4ZzVSbF9pcFFoZUF5YzdvZ1BCYTM5dlRfaUdDM2ZkVjNMaFBjSkV3TE5wR29oS0pma21MbXM1UGM4TGJFTlRsTQ?oc=5"
+      },
+      {
+       "outlet": "연합뉴스",
+       "title": "AMRO \"한국 내년 4.0% 성장…AI 호황을 일자리·소득으로\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kYVFRTVByM01odEtMb29rb3pvcjVLVm5teHhoQjhrdGFJeF9hTDI0a1VMd1pOWWdVTTYtT2xOVGtYdE1SN2ZnSVJRTWJ6anM0MU9SVXF4andDSzjSAWBBVV95cUxPZnpGMVdsak1kNU91Q1RidUxtMWIxbURudW1vMUVzQ1JZTXJZN0xDR1ZZcDZEdXJLLVVFZGlBTmhLbEIyck12SUtNSXlDTmhuNm5zbmdtN3lidl9VLVF5VU0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "금융당국, 고위험 주담대 위험가중치 최대 4배로…은행권 자본규제 강화",
+     "summary": "내년부터 고가주택이나 고액의 주택담보대출을 받으려는 차주의 대출 문턱이 높아질 전망이다.",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wU0dONHJGUnJKalJBZDlQVS1UOV9oT3Mwb1d1LWI5dk9pN1U1aTVvLUlzMm1OazMwSm5BNW9KTjE2ZmJsZXV5aV8tN21PRGRxWWE4b0dja09GZEk?oc=5",
+     "published": "2026-12-10T03:03:00+00:00",
+     "outlet": "KBS 뉴스",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "경향신문",
+       "title": "대출 4억 넘거나 25억 넘는 주택대출, 내년부터 까다로워진다…은행 부담 커져",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TYzJiSEJWTFMyQXJlWnNxNndEa21uYVVKMl9QdzNLRTlNWkQ3SXVEVGpEQThxdXhZb0s3c3FieEg1c2FRQW4ya3hWUEtSV3R5Q3g1LWV6RzhEdw?oc=5"
+      },
+      {
+       "outlet": "제민일보",
+       "title": "은행 가계대출, 11월에 4조 7,000억 원 늘어…주담대가 3조 6,000억 원",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUlc5a3J4U3BHZ2MyV2IyQ29fTWZFdGhNVlpZMVctR2lrOGs0aV9EUHlPVVEyR3dmTXhHSDlGeXNRaW5uN0d1dVhZUTZRVjFGWkUzOXJoRmpVcUV6alNucmF2MWVfUQ?oc=5"
+      }
+     ],
+     "direct": "https://www.yna.co.kr/view/AKR20261210099100002"
+    },
+    {
+     "title": "알바생 영상에 '1900만뷰' 터지자…이삭토스트 7000만원 쐈다",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85M2RhcDFXc250eFIzemJSQWYwZnBPTEdVZXdUeW5qUU9EQ0tkd1FfZjY2SjlqOXBmNDItTHgyYkVEMW5lUWVpT0NCaml4VXc1R2daanFFUDRrQQ?oc=5",
+     "published": "2026-12-10T04:41:25+00:00",
+     "outlet": "한국경제",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "KBC광주방송",
+       "title": "\"아저씨, 그거 나예요\"…토스트 굽다 500만 원 받은 알바생, 또 700만 뷰 '대박'",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SEllZVllZEFfSktZMEJoUVQ5WlZuRHQ1V0hzMnV2a3JoaUtwSU1lYUJuVGotWVdEb1NLbW1FNmRXS3duNlhFYTFJbjZxU1RjR3d5QTdTNEh0VHpIcHBHbHJ3?oc=5"
+      },
+      {
+       "outlet": "머니투데이",
+       "title": "'이삭이순채' 열풍에 매출도 '껑충'…이삭토스트, 가맹점에 홍삼 선물",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tdWFvUG1zOG1iMk9mVjR6b3hDRTdoaS1Md2FGdnJEbTRhLURFSE1tWUJ6UERubzBQejZZUktfTG5IdGlUaDlaa0FiNndBNURNa1piYjFja2xBVzN2M19iU3J1SDFrUmpIOS1z0gFwQVVfeXFMT0JMVm8tNE13aTFjUmNMcEt6WnBsTkNkN0h2TWJiU0NaekstUlRqOU1sX1FzOGRaX1J4Y21hMXVSYkh1V0QxYkhKZjlpWGc3Z1lxWmN0WVJQNHlwQ2ExbFlEbXZNVnhQQkJpRWI4QThTbA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bU9RLTR2N0F2SzBqWmtLQ2FDb28zOENMTkNhWEwyTHJYWVdZR0ZZcEFqZkZ4Tzg2RkhiOUFKd3hMejdDWERBc2tUdzhRdHk4Smtwc1kzMWdreGRVWGw3NGtFRV9zdEVzdHJwajNOaWg?oc=5",
+     "published": "2026-12-10T01:30:10+00:00",
+     "outlet": "연합인포맥스",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "정책브리핑",
+       "title": "국민성장펀드 40조 원으로 확대…우주항공·양자산업도 지원",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnLVdjOWZpX3BENFMtOEtRbG1PZHVfRTBKUmV3VGtmbVJ4NFVaMFhsd0I1SVNxWUFUdjRvR0dHM0Y0RklDc3hZT1FpdTViU25JeThDTjF1RkNiMThHUGN0aGlqRlM0VE9pT1IyUw?oc=5"
       },
       {
        "outlet": "경향신문",
-       "title": "통역도 제품 비교도 ‘척척’ 근데 박보검은 못 알아본다?···70만원짜리 젠틀몬스터 AI 안경 써보니",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05azByMWVYRFlBX2VzbGtaeGpQTWpES3VfdzVsakx3MmNSQ2lVbmlhOF9jTGdIXzZQS1NHN3dCeHlLaGw0WXc1NmFQdEdzeG1TTzZXSUxkb1RhUQ?oc=5"
+       "title": "국민성장펀드 내년 40조로…피지컬 AI·핵심광물에 투자",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VW5mN05lOWJXOHpUTE5Ta3JuVEJWX21MNHMzOWlpZW9JVUI4M0hia3dwQlNVNUwwbTkwLWR6OGZ6NEZ1U2NfNUtsNXlUd1h0bDFySTlQYnBKdw?oc=5"
       }
      ]
     }
@@ -806,154 +814,156 @@
    "source": "Google News",
    "items": [
     {
-     "title": "조희대 대법원장, 탄핵소추안 발의 앞두고 침묵 출근",
-     "summary": "조희대 대법원장이 자신에 대한 탄핵소추안 발의를 앞둔 9일 별도 입장 표명 없이 출근했다.",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRU1PN3A2ajVtbHNyR1BadEZkdDdrM0ttNklxeXQ3ZUlXR2RybzJKMVNlVG5DRkdsVU9RZ0RsTHc1eUFVZTNNRlJ3R0hOV1lWdDN0Mjl5VEhfbEtBSjktS0FPMV9YMGxublNVWFd0akVJUVNKTnhSQzA4UnlwejQyMkFZRWpJRjg?oc=5",
-     "published": "2026-12-09T01:02:33+00:00",
-     "outlet": "조선일보",
+     "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 무기명 투표 시작",
+     "summary": "(",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5",
+     "published": "2026-12-10T08:17:29+00:00",
+     "outlet": "MBC 뉴스",
      "coverage": 5,
      "related": [
       {
-       "outlet": "edaily.co.kr",
-       "title": "[속보] 민주당, 야4당과 조희대 대법원장 탄핵소추안 공동 발의",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFJQbG8yT2hmTDFxRTdYa2NfQVRJcXg1MUZYOXFMVWRoTTNmUy1lSUh2X1pKUklCUTRJOW9IR25tUVB6Y05KSHBuSFlpVVlCcHpoTmdHLXg2TlVPRmc0TjJ1Z3MzeDZqZkYxYUhVSm1MZU9tbVVucTVnMm8yTUlGRw?oc=5"
+       "outlet": "JTBC",
+       "title": "[속보]조정식, 국힘 농성 뚫고 본회의장 착석…곧 조희대 탄핵소추안 표결",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uS1I4YXJXT2JxaGoyRTdqSkRrRUNIeE4tRGJOTDlTR1EyM1E2SEluR2swMGxJdVJZZVl3dmwzVUNQeXM0SHU5Ulp2dlFldlhmSC1qRA?oc=5"
       },
       {
-       "outlet": "동아일보",
-       "title": "판사 출신 국힘 의원들, 조정식 의장에 “탄핵안 표결 말라”",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxOTNRTW1jMWJrX21nV2JVWVp0dFkyMnJtbk5nX2ZFUlEzNXQ1UzJFZTA4Ty1GNzkwTTliemxBTDk0dGw0bzJ2alg3Y1VDUC15TWM0WUFlTHo5NjRwckdiSkl6NV9iWE1FTHplVlgwdjBJWjBnNnJ30gFmQVVfeXFMTnBIcU1ScDNtQURlOHdweVRhMWlOQW9fSk1YcElwQ3U0bTltOTlKRnlJZFJIeGZycUtXM2tGZ1dZSDYycURQc1RUQjdvb2tLTVRxOWVHWC1QZVdydC1vOFVRcHA3OExR?oc=5"
+       "outlet": "문화일보",
+       "title": "[속보]‘조희대 탄핵소추안’ 무기명투표 돌입",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VZHo5N2hrazJMb1JFSmVLLTYtbU9iV1FvRlVsaGtHVVBab2RIUzVxd3ZLZk1TR2FNRzVJQjl5TU1QcFRaaTRwbW9xTkRXZDRU?oc=5"
       }
      ],
-     "direct": "https://www.yna.co.kr/view/AKR20261209036800004"
+     "direct": "https://www.yna.co.kr/view/AKR20261210173800001"
     },
     {
-     "title": "[단독] 한준호 행안장관 후보자, '뇌물수수' 혐의로도 고발[영상]",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CUXR5aGo1Zm1sYXIya1c1SkR2Y0k4NXRZcDJXM3pNTkVJdl9KNTFRQXAwNnhNOG8xcXM4eEtMRzdwbjFBSEt1SXZzc2FLSjNUWnc?oc=5",
-     "published": "2026-12-08T20:00:00+00:00",
-     "outlet": "노컷뉴스",
+     "title": "한준호, 경찰계급 질문에 경장·경사 빼고 \"순경·경위·경감·경정\"",
+     "summary": "한준호 행정안전부 장관 후보자가 10일 국회 인사청문회에서 경찰 계급 체계를 묻는 국민의힘 주호영 의원 질의에...",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBZmYxUFl6bHZJQ2s3eGxuRktEa05uSHY0U1Fpb1RzNkRZa3ZpTEg3Rmp6WU9JRFFVWVlUSUk1OWk5VDYzdUdkUWpsX2NkRVlRRGd0NnBqdmhEdDRkVDdWaWtDb3hOakk?oc=5",
+     "published": "2026-12-10T02:56:00+00:00",
+     "outlet": "연합뉴스TV",
      "coverage": 5,
      "related": [
       {
        "outlet": "MBC 뉴스",
-       "title": "주진우 \"한준호 보좌진, 후원 뒤 채용\"‥한준호 측 \"전액 반환\"",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQldqc2d3S1dJbXZzZGdBQ2d6TGtDZkJKZmRWcmd5LXNlWGhWT2pkbGw2R0VoVlJiejRsNmczekJWU2dHUjJWQXdwUmxvTWttcVNhRWN0TGIzN0xsenRtTTU0THdlTGtvSVluNGpxRlBLa2tpbWVGadIBeEFVX3lxTE1DSm1CR0o3VzdFblVPcHVsTFN3MzdvR20wcHc4Ml94RmZWRV9yS1VjUU9QYXVUa3J4VFpFQllzNTAwVHk3cExmdVRmTk9QeTcwZ1pYTG5EMy1HRllEVWJNUmIyT2ZZS2NEN1BtN0NIVUJVT0h3U3B2dw?oc=5"
+       "title": "왜 장관 되려하나 묻자‥한준호 \"대통령 의중 있었던 것 같다\"",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNjh6MWxPLWp3UlJOWmVTNnZnUmV2UVgxNFZRbkdVUmNIQTVtZnIyQ2M3cUlHVV83SENFaXZaaTB0VE1KTjZBd2M5d1g1dE13S0hQdm1ENzJ4UDhmbVlkMHBkM1ZUbjNFUHBWbXNsYWxjbVpTVUNqZ9IBeEFVX3lxTE85SlQ2bEdvaGVPMGs2d3h3by1DaXBwRko2MEdmX1hlNDQtQXpKbjhSSE9MQnRzbnRlN3hyX3g4cGdtX0xpQzI3eXdKUG9MLTNKbVB6ZHdhU3gyWWoxTDFPaHBoM3ZYOXhZejFCMWpxbzVJR0RUTmxjZw?oc=5"
       },
       {
-       "outlet": "동아일보",
-       "title": "국힘 “한준호, 고액 후원자 가족 특혜 채용 의혹”…韓측 “대가관계 없어”",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BaFRtZkxQaWE5YndnX254SHItdGxwZElpRHBMMHVUTDdEVXdvbGlOREcyM214TWt4V0NtYnpzN1dqQW1UYng3M2RMSnJiRWVSNW1taXRzc2hHNzU2SUdFemdIUUNZTkIzU1p4Sm1RcXlCTjNZLVQ00gFmQVVfeXFMTXZ6QUVyM2RRWUdJYUh4MWhfMnFNZzM4bWN1ZlJ5YzZtcExFbmI2SXY2M2xlU1pHVGdRWnVfSmFWR0hLbXRRWHVZYi1kMGEyZmM3MTN3OEpRMEdOV3JaMER4Yk56anVR?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "한준호 행안장관 임명 반대 53.9%, 찬성 24.5% [KSOI]",
-     "summary": "한준호 행정안전부 장관 후보자의 임명에 반대하는 의견이 찬성 의견의 2배를 넘는다는 여론조사 결과가 9일 나왔...",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55TTJUUEpOOTludkoxQ2paUnBCTTNoS0ZLbGQyUDI1OGNpT25GUEJqZUl4bHl5UFpVUzRPRlJZRjQ2eWx4U1hRTlpMclgyY1gyVkdFVjB0ODJHQWIwSUxEM0tYWXhodzRlaWc?oc=5",
-     "published": "2026-12-09T04:37:00+00:00",
-     "outlet": "한겨레",
-     "coverage": 4,
-     "related": [
-      {
-       "outlet": "KBS 뉴스",
-       "title": "‘연세대 서울’ 기재에 육아휴직 논란까지…여당서 난색 기류도",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cVNTZkJhdGFvNWhudV9oZnFKV1JJTUhHd1B5YUZoeUxzWEdTYW9pVVJhOW5oWVlUZ3JuOFNMSnlSMFlGZno2bkFob0ZjT01ldWRnWDZBSG1kT3c?oc=5"
-      },
-      {
-       "outlet": "경기일보",
-       "title": "한준호 장관 후보자 임명 반대 54%…중도층도 절반 넘어",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cDVTd3hyQlZDVmM2dXRBRW9FazRkMUNTeHZJRjhEN05fT2prejhLYjZZWHJTSDNLRGRoRjh3THFtVC1qcUJMTDFXNVQ3MTMzM3NHZjZpWF9fdmc?oc=5"
+       "outlet": "연합뉴스",
+       "title": "한준호, 초교 전학 횟수 추궁에 \"다닌 학교 속이겠나\" 발끈(종합)",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KWklDZGVtVW5DbTVJdjdhR2dMVk5HN2w0VDJybzZCZlBfRkJ6b3ZTVkxkeHZlSlBxYUdiR0swbEdKUG14a2llamZ4SmpNWnhOakpUQ0JueVBsME3SAWBBVV95cUxObHVFeWJwcmVFcXlmUjNmZE1CRmQtM21fXzBncmtId25VbkpmZmtJZ0p0c014NkNYMHdxeVNTVGRXOFdSMUFxSFNiNDVuM0l4YWROMGtsdnN2OHZGWlhzRTY?oc=5"
       }
      ],
-     "direct": "https://www.yna.co.kr/view/AKR20261209081700001"
+     "direct": "https://www.yna.co.kr/view/AKR20261210096500530"
     },
     {
-     "title": "조작기소 특검 보좌할 특검보 7인…특수통 검사 출신에 탄핵소추 대리인도",
-     "summary": "이임성 조작기소 특별검사를 도와 수사와 재판의 공소유지를 담당하고 특별수사관과 파견 공무원들을 지휘할 ...",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5palhfVnhjMGZyQWZQbEhwR3FxUXVkMXNZa2s4dUdDUFV2bnBZcnRsQVdFN2QzajB6Zm1WM1U5RUhKQ0VORUM2Q0k0VVI3WUxKR1JQR0xIQVQ4Zw?oc=5",
-     "published": "2026-12-08T12:58:00+00:00",
-     "outlet": "경향신문",
-     "coverage": 4,
-     "related": [
-      {
-       "outlet": "법률신문",
-       "title": "‘조작기소 특검보’ 7명 임명… ‘특수통’삼성 부사장·靑 민정 출신도",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NTFYRk5BSkxFVUVFOUxmdVluejBYZ3hsd3BaanoyZnJ3U2sxY205bEUxdGNFdHd5Mk5WNmd5b0RBOFFmREV1SUZabHRoS2ZLdkxPWjk4c3RRR0ppcGVKUGpVTjhEUGotLTZXOERB0gFyQVVfeXFMT09vbmVTOUZuX3lMdEZJNFFJc3BKRE1HT0c0bS13VG9GZjFvUXVyZ0FYTlg5b2F2a0pOWkUwTzdoX04tNkZHVE43QmE1SE1CbzlkRnl0UXZRckQ2OEJRQXUxQkJ5dHJaRlVGU25oS0Zma2JR?oc=5"
-      },
-      {
-       "outlet": "뉴시스",
-       "title": "특검보 인선 마친 조작기소 특검…사무실에 '검사 확보' 급선무",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWVWNrTXpzRDViRzJVXzdoZ3EzQURMRmdNbUE4aGxETlUyNFRjUHpzVC1YaHFxTHFySDlLS2NCT2pKZUFFYUNVclh4dlBuVDVMeDNHenk4ZEZnNUxHNEJ6NkozQkbSAXhBVV95cUxPM2t0LV80enhJeXNvZGJKQTBhandOaGN3NHBlaWRGRnVKSlpfRWw0dUtTRzYwbjZwSVAxU01lRU9OdjFJekRmX3lzc1BMQk1tQ2dQM3lrLUVrUHJxZnBBSnZmTF96WEVVa05QamR5OEdJemdtX0lKUWo?oc=5"
-      }
-     ],
-     "direct": "https://www.yna.co.kr/view/AKR20261208164451004"
-    },
-    {
-     "title": "北, 전원회의 앞두고 경제 성과 부각…\"현대적 축산농장 건설\"",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LWHJkYmlZRFZURldvQTh6LWkzRW9CVHo2NDFEQ18ySzZOVklHSThCMkdTdG1GRWk1UGp3d0xzX2QxRWxkb0FPM0FPaXR6YWtMUTZwZUNNeGVvUVXSAWBBVV95cUxPc1h2X0FsUnRpNkx4MDJyT0NmbnRTeTVsZ1gtN05nMFZQaUxNeFQtb2syQUh6ZEhtTS1zWnRFRmhIcXNfYjNaWndOU1ctRXVKXzlES3NIRG5nelBCdVFkaVQ?oc=5",
-     "published": "2026-12-08T23:41:18+00:00",
+     "title": "민주당원 출신 尹지지자 국회 앞 분신…조희대 탄핵 반대 주장(종합2보)",
+     "summary": "더불어민주당 권리당원으로 활동하다 노선을 바꿔 윤석열 전 대통령을 지지하던 인물이 조희대 대법원...",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FdEZDVk40NHVPV0JIanB3cWZjREp0a3YxTEFWR1lERmVnV1ZLN2JybFktbUp6Zk95ejN1cWx3LVZ0SjF0NTVxVDJBYV94REJCdm9rRTlMRTl2REXSAWBBVV95cUxONTFDNF9uRlpfcVFKR1UtcUh3anA3ZldlQUM1MzhDLUpCSUx0NlZtV3NIUEhzRl9NMHFqYzhKOWJWbXJpWl9GbXY0VGpSaXY5V3l6TzZtc2xvTUlCbVNfdmY?oc=5",
+     "published": "2026-12-10T05:01:58+00:00",
      "outlet": "연합뉴스",
      "coverage": 5,
      "related": [
       {
-       "outlet": "뉴스핌",
-       "title": "[AI로 읽는 노동신문] 12월 9일(수)",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qSXVkSHVBVHdTQ0VNb1JGT1RVNEpHdms1dnk5VW4zRWI2ZVZQUFNXbTRlY2FmWDRHcGk2Tm43d2hKbGlJemhoYTZlLW5CTGNWY3NpUkJlSVFudGpZ?oc=5"
+       "outlet": "경향신문",
+       "title": "국회 앞 폭발 차량서 발견된 종이엔···“김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경]",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5"
       },
       {
-       "outlet": "뉴스1",
-       "title": "北, 지방공장 간 품질 경쟁 독려…소비품 다양화",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyWWtMVHUzZmtSa0hnZk5PYU8wSHg3bkR4ZVhNdzZRbW1qZmF0OVVNeTdfdEcwTk5PVkZXRy1qb2tRZV9fTGZkVHI5WQ?oc=5"
+       "outlet": "JTBC",
+       "title": "\"조희대 탄핵 반대, 대통령·여사님 석방\"…민주당원 출신 윤석열 지지자 국회 앞 분신 시도",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qdU4ybENXWHVRYndJQXlvbFdiUFF4a1o1aVNEa3dabm45eUUwdmVLVlFDQXAxUFY4am95TVVib1VUQzZKSC0wT1dNZjl3RVdZZVBXeg?oc=5"
       }
-     ]
+     ],
+     "direct": "https://www.yna.co.kr/view/AKR20261210111652004"
     },
     {
-     "title": "트럼프 \"연방정부 셧다운 시 일본·한국에도 영향 줄 것\"",
+     "title": "대법원, 이상민 전 장관 내란 사건 14일 오전 11시 선고",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RN2NnNUJiMVU0QTQ3VTg5ZUdxOGZ5VEN5dENGZS1JZEM5RzFmbDUwN3BhclFiWnNyRzgwREI3MG1WVjQ4YnBGbEVTeUEwNjVTUVpuZ2ZSMEc5S25PdzNFQ2hnVlgwV2E0SEwtamluMnZ1OWRi0gF0QVVfeXFMTlhTNk14TDJ4dEZlNG00ajhwVGQtSmh4Z3NjT3gwNzh5UmNaam40NEFoTkNVWU5WY0VRdVhwd3kxTUNuRV9xUTJDd1dodnh0aWZfMHEzUW1xb1AtemVjNktZcU5VMFR6Vk1BamFRV0loTnBmOWk?oc=5",
-     "published": "2026-12-08T01:11:30+00:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01eno2MkIxM0Flbm11UnhPQlQ0QWdDNWRSeWVRZ2ZlM19PVUFWRUg1WUh1SFFVZHZGZzNKcUNsYWJnejE2eEo4Q2tQR3dfMU1neHg0T1BFQWxRWTZzMzRRd0RkeHhYblN4UFZ6X21ob2t2aEdCRzlJ0gF3QVVfeXFMTUdLcWtfLU8tRExIM19TZWViTXJaa3YxUXNHeGY2c0J5YzFhUDRCX0dLRUh2ZmNVZE1lSmhhbFFoeDJ0QVpjdzVmdlRUbFRUZjVWa01Nb2hYWHFYTjNRTjBROS05TDRxcmplWkI4OE16MDVUZjhUMVk?oc=5",
+     "published": "2026-12-10T01:58:05+00:00",
      "outlet": "MBC 뉴스",
      "coverage": 5,
      "related": [
       {
        "outlet": "경향신문",
-       "title": "트럼프 “셧다운 땐 한국도 영향”…유럽 주둔 미군은 철수 준비",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yUExrYVVZMmtsakFLZXpHVHJFai1meXhYUG9ZOG5qMHFJd3JwSmFyeEJXazFuZzRRbFNGT1pLUEJ0SXlZVm9EYTJ2dnVYbGRqaVJmaUVhXzJmQQ?oc=5"
+       "title": "대법, ‘내란 가담’ 이상민 14일 선고…구속만료 나흘 전",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qRW53eG1kUVZ3N1J4ZmFjWWVadUFQZ3pPYXdyTzB6eS1nWl8tUklYLUJpOFRwTjBCeGh1ZGNiNXR4QVJYNTNidjI5cURVU1lWMnN3R3hOMFpWdw?oc=5"
       },
       {
-       "outlet": "연합뉴스",
-       "title": "美국방 부장관 \"中국방비 1조달러 육박\"…국방예산 통과 촉구",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GMFA1WGpsQ3RncnE2MHE4M2U1Uld5VUtQa1ZlSWpsRnR3MDdfNTZLd0FWdl90bkxCclF1VUQ0TlpVcjlUUWFrU1VlNndnUTRHOVV0ak9wbFhiWlnSAWBBVV95cUxOaFMxZDJYUGZLMTdtb3JiRG9CX2JGRkFpTzI5SDVGQXowa29NU2U2OUhHZl9waGRxdmJXQVotWjdqeEcycGUzSXBDV1ljcGM0QVYyYmlrcTd0OUtRT1V5LVA?oc=5"
+       "outlet": "한국경제",
+       "title": "[포토] 야호 방학이다~",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtbXJoRDYwRlV1TVAtcC11bTVZVzBqTTB4eHczMmEyZkFmWUVqSHdxMm5OY2psbGhsSzNVc3l5X21oZXdKQVRDSVROcTBsRmlDel9UeUNBdWhZZw?oc=5"
       }
      ]
     },
     {
-     "title": "펠로시 前하원의장, 고별 연설로 40년 의정 생활 마무리",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUm1JQ1V2RWp0WDhCTFpfT0VxTDVLQ1k3cDlDLXhmT1Z2WVN2UGNqemt4eVZ2NVY1ZndkaW9CVlNWVEVXSzVVRGFhS2o5TDJBTVZfVHdELTFXa2FTY2xMUWFwLXBjY3RLNVdOR0lBVm83VUZJcGl6ZVhSdHhWVDZ3bTN6c1U?oc=5",
-     "published": "2026-12-09T02:42:00+00:00",
-     "outlet": "조선일보",
-     "coverage": 1,
-     "related": []
-    },
-    {
-     "title": "[특파원 리포트] 김정은 ‘불신 외교’의 노림수",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEp4aVZCRndnbEhsTmhJdFNOcXdHTFp4NG1FendGdWhSMjBYdUhvS05ZdHFzR0NZc3kyTXROWlZaNlhPODc1dXFsQ2R3TlBJaWtYZXpEYllYMm5YcGFtcXBVTlN5S3JVTzZmRW9KS0trSmpsWUtERG0zck1xQWF5NjBacmRTcHc0Y1lLRU42TjBkdWts?oc=5",
-     "published": "2026-12-08T14:48:00+00:00",
+     "title": "李대통령, 방위사업청장에 김일동 차장 임명",
+     "summary": "(",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVZOcXRSRDQzWTZHTkg4YmwweEVYRVVhajdpVDBJX1pBYVJEVVI0S2U1akJ3V3hfSjlxbzNSQzlRX1BZZGs4OXdHYWVYZlM1MWp6b2RUdVd6c21fN2pORzdoYXh2ck0zTzFJOEpuNXA5RW9qYy1DZ2pSQW03UzdnQnI2bUlNR3JSdWtxM3J4S3c?oc=5",
+     "published": "2026-12-10T02:11:12+00:00",
      "outlet": "조선일보",
      "coverage": 5,
      "related": [
       {
-       "outlet": "뉴스1",
-       "title": "공고화 단계로 진입한 북중관계 [정창현의 북한읽기]",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eTBxWl9JNGFUM1MwZ0MxRVJBblhadGlZc2wxREJRTlZUOVBzdVd6TklNWGE3c2MzS2F0VkVLblROSlRVcExWbkQyX0s4bDh1Wmc1NGlMems3MnFsOF80?oc=5"
+       "outlet": "JTBC",
+       "title": "방위사업 20여 년 맡아온 김일동…이 대통령, 방사청장에 임명",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnZVowbFpnZmMyZXJTV2VOOUZJemRpTUhjSTFJWnQyTmVoQmticklVZU9keGJ1aS1BeFFBVF9aWVE4VE50Y2lZZmZuMEhLVHU0ZWVRMQ?oc=5"
       },
       {
-       "outlet": "VOA 한국어 홈페이지",
-       "title": "이일규 전 북한 외교관 “김정은 국빈 방중, 대미 협상력 강화 포석..북한, 유엔 기구 복귀 위해 물밑 접촉”",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SUVUtRVdCNmdjaDBQV0luQlA4VU8ycGVZUVdiOU8tdFpvSzZIVGVfcXcxSEJaVFR5UFh5YVkyVThRQjhPTUZlQ1Rpc3lHN1Mtem1Qd0thal9kdC0wZG9rOFNLTEZFclhuYXFnYkx1LVJfd9IBdEFVX3lxTE1YMzV3d29nWjRhb1FxbVgzbUZzanZZLVJDYkNzcmlQU0VfR180U0pLY29oV2J3Ml80SzVjMDFHTzlvYVBweFBXSjBQNkR0eGlHWnV6S0hSM2NiMlhIc3VMejE1YmNTM0ZZc0xqbDY2WGhOWm1U?oc=5"
+       "outlet": "뉴스토마토",
+       "title": "신임 방사청장에 '김일동' 차장…\"방산 강국 적임자\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHSFh6TVNYVmZFRlhfR1J4NlFjVy1tUFQtMkZwVEl4d3RTNW9tUi1qMzVPc2lrNVc1MU5Senplc3EwM1JaQmx5Ql9TWnpCWnVRNzg1N2w3Ri1pcjFOejQtbw?oc=5"
+      }
+     ],
+     "direct": "https://www.yna.co.kr/view/AKR20261210092000001"
+    },
+    {
+     "title": "‘서울대 10개 만들기’ 탈락 전북대, 민주당 전북도당 공개 비판",
+     "summary": "전북대학교와 더불어민주당 전북특별자치도당이 '서울대 10개 만들기' 사업을 둘러싸고 입장 차이를 드러냈다.",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1dLR0FEVkctR2ptNlFtd1Rqb2xyV0ZIemFCT29PWWpOcl9RMktHcEFseTlySzBFdGgzeFpmalpHd0lUejhMREtmaVRBbERiUVdZZGZyaC00QjhoWVk1SHhsM3g0ajR3Ry04ekNqMnQ2c3lPX2dlUHdVWnl0NmlKMURodDdsblhfR2tiNThsT2w?oc=5",
+     "published": "2026-12-10T03:03:00+00:00",
+     "outlet": "조선일보",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "전북일보 인터넷신문",
+       "title": "전북 홀대 논란에 침묵하는 민주당…민심 이탈 자초하나",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVZ0xtSFFLOTVZOGJISXUzYzVVZExZYkptNkYzSU9oTUFNUXVEd3RQQkkwSUJoVWxSVTVWeXNoSmN3cHFDNDZVN1hscVdDak5QMEg2N9IBWEFVX3lxTFBnLUVfZXNCbWNreEtKR1VNX1pISmdtSlJwSjB0WlBrRUZNMERvcU91djhuN3dQZlQ3bVRYcHUxRm05bmVXVjNDalUta1hjMnJRdlFjS2RBRjM?oc=5"
+      },
+      {
+       "outlet": "연합뉴스",
+       "title": "충북대 \"서울대 10개 만들기 사업, 공정한 성장 기회 보장하라\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWWh2ZmR6d0U2cC1sMGVWd1liMHFXV09PU1kyZGxMel9KLU83LVNDV1BSZzZzaHpCMWdyaUk3aUhDQU1FeTlILXFIbjRYZE1sZi03aXlTS2ota0nSAWBBVV95cUxOMW9jU2s4NWplUG5PNzFSbG93MnBlLUFTTVV4Q0NhbTJYVDlQNlc0dFFhZ0lkZHV0ZmUxVjM2QWU1eWRfYUd6QUc2c2ljVmJvYVc1REJJT2NkMWxRSU9weWY?oc=5"
+      }
+     ],
+     "direct": "https://www.yna.co.kr/view/AKR20261210135500055"
+    },
+    {
+     "title": "‘부지사라도 부릅써’ 20년 제주 부단체장 잔혹사",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfYzFLMkF0SnRTdTJMUC1VMzIyMGhSMFNSZENQdTVtbTZQLTdJNXpMSnl1WGRVa09BU0tUbEhFUEFTNFVNa0ZBNGRlOE1QZmQ2NGt3OHpDSFByWTZtYkl4QnBVd2oyVHpPdGhR?oc=5",
+     "published": "2026-12-10T02:12:00+00:00",
+     "outlet": "제주의소리",
+     "coverage": 1,
+     "related": []
+    },
+    {
+     "title": "이 대통령 “중앙지방협력회의가 ‘제2의 국무회의’ 되도록 노력”",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KblN2dzRCTTFJVk9oYlVFNDJzUTJYa2lqN3NTenpqc3NaTnJ5bWNsSUs5QmktQnBHbV9PM1dsNmRQU3pROHFibVhvNXJwQll3eTdqZlIxbzVfQkZmcG5XamllOUdTQWZIdGk0T1doMjRvOTV6?oc=5",
+     "published": "2026-12-10T07:28:00+00:00",
+     "outlet": "한겨레",
+     "coverage": 5,
+     "related": [
+      {
+       "outlet": "MBC 뉴스",
+       "title": "이 대통령 \"중앙과 지방 원 팀이 되어 기업 도전 뒷받침\"",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhLS1hQVd0U1k1cW84RjFnaVRyZWZzdFlqVUptdU4yV3Nhb0VXRmpBcmlfdEZrR2paS1FtLWF1NF94cnVsZmxoMk9nQnhiMW9NeDhZM1FOcnJza290a2FIMWxuRWFESjNLMG83NVQ3cWMzQjkwajVzedIBeEFVX3lxTFA4SEF3Um1aQXJ5czhJWTJ2OXNjeks5d2hnQ2FvblNQdHc3SnNpeWRQOHdNTjJjeXNHTGlJQ3ZaZnlfV0YzY0M2b1FNVDJaUFdZQ2gyalpXeGhDbTZGT01ocUFHR25ncF91MXM1ZlNFRkZmQmZDWDhlUg?oc=5"
+      },
+      {
+       "outlet": "연합뉴스",
+       "title": "\"교육으로 지역소멸 위기 극복\"…교육감협의회 콘퍼런스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ekpGMnZ0UU5DSE1DT2diekZ1NFczNS15RTlQelI1elhQNWdEZzBqZWRhWnBkaGZkVVBVTUptSzBpYkZYLUV1YThyRXJHUTZUVGhleDVGbF9rNWfSAWBBVV95cUxOM2t2a1JnV2JUNWx2MzZPWDRaN3M0N3QwNWRtLS1nWHlJTk1QTVlHc2RDbE5BN0IwSUlTV0J3eVFDR1p2N2dhV1g0b0RHRU5PTnpKNWtlTERCLUFUTmtIcEo?oc=5"
       }
      ]
     }
